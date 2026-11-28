@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "events": [
     {
       "name": "天守4階テーマ展示「新収蔵品展」",
@@ -534,20 +534,6 @@
       "url": "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/2/2/25353.html"
     },
     {
-      "name": "花江茶亭 呈茶席",
-      "castle": "萩城",
-      "pref": "山口県",
-      "region": "chugoku-shikoku",
-      "type": "体験",
-      "start": "2026-11-14",
-      "end": "2026-11-28",
-      "free": false,
-      "resv": false,
-      "desc": "指月公園内の花江茶亭で、11月の土日祝中心に10〜16時に抹茶を提供。一服700円から、入園料別。",
-      "source": "萩市観光協会",
-      "url": "https://www.hagishi.com/post-29481/"
-    },
-    {
       "name": "【好古園】紅葉会",
       "castle": "姫路城",
       "pref": "兵庫県",
@@ -716,34 +702,6 @@
       "url": "https://www.himeji-kanko.jp/event/2025/"
     },
     {
-      "name": "ぎふスターウオッチングin金華山",
-      "castle": "岐阜城",
-      "pref": "岐阜県",
-      "region": "chubu",
-      "type": "体験",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "free": true,
-      "resv": false,
-      "desc": "金華山展望台の屋上で18時頃から星空観望会。参加無料（ロープウェー代別）、曇天・雨天中止。",
-      "source": "岐阜市 観光",
-      "url": "https://www.city.gifu.lg.jp/kankoubunka/kankou/1042128.html"
-    },
-    {
-      "name": "安芸ひろしま戦国絵巻 第一話「吉田郡山城の戦い」",
-      "castle": "広島城",
-      "pref": "広島県",
-      "region": "chugoku-shikoku",
-      "type": "祭り・パレード",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "free": false,
-      "resv": false,
-      "desc": "安芸ひろしま武将隊が13時30分から本丸上段で演じる全4話の初回。題材は吉田郡山城の戦い。",
-      "source": "広島城 公式サイト",
-      "url": "https://hiroshimacastle.jp/news/news-2768"
-    },
-    {
       "name": "冬の企画展「阿波の庄屋－板野郡吹田村から－」",
       "castle": "徳島城",
       "pref": "徳島県",
@@ -770,20 +728,6 @@
       "desc": "皇居の坂下門から乾門まで乾通りを歩ける秋の一般公開。入場9時〜15時、手荷物検査あり。",
       "source": "宮内庁",
       "url": "https://www.kunaicho.go.jp/visit/event/inuidori/inui-r08aki.html"
-    },
-    {
-      "name": "11月のみどりのまちマルシェ",
-      "castle": "福岡城",
-      "pref": "福岡県",
-      "region": "kyushu",
-      "type": "グルメ・物産",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "free": true,
-      "resv": false,
-      "desc": "舞鶴公園三ノ丸広場に糸島の野菜や焼き菓子など約20店が並ぶ。10時〜16時、ワークショップも。",
-      "source": "福岡市緑のまちづくり協会",
-      "url": "https://www.midorimachi.jp/maiduru/events/detail/1150"
     },
     {
       "name": "アニマルフェス",
@@ -2060,20 +2004,6 @@
       "url": "https://www.hakobura.jp/features/434"
     },
     {
-      "name": "甲府城ウォーキング2026（第1回）",
-      "castle": "甲府城",
-      "pref": "山梨県",
-      "region": "chubu",
-      "type": "体験",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "free": true,
-      "resv": false,
-      "desc": "県埋蔵文化財センターの主催で、甲府城跡の石垣をメジャーで測りながら歩き、その特徴を体感する。",
-      "source": "山梨県埋蔵文化財センター",
-      "url": "https://www.pref.yamanashi.jp/maizou-bnk/event/r8/koufujyouwalking2026.html"
-    },
-    {
       "name": "甲府城ウォーキング2026（第2回）",
       "castle": "甲府城",
       "pref": "山梨県",
@@ -2114,20 +2044,6 @@
       "desc": "紅葉山庭園前広場のクリスマスマーケット。入場500円（前売450円）、20時半から参加者がランタンを灯す。",
       "source": "Wonderful Christmas と ランタンナイト SHIZUOKA 公式サイト",
       "url": "https://xmas-shizuoka.jp/"
-    },
-    {
-      "name": "松山城ふるさと講座",
-      "castle": "松山城",
-      "pref": "愛媛県",
-      "region": "chugoku-shikoku",
-      "type": "体験",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "free": false,
-      "resv": false,
-      "desc": "11月28日13時30分から約1時間、松山城ロープウェイ駅舎2階会議室で開かれる講座。予約不要で入退場自由。",
-      "source": "松山城（松山市）",
-      "url": "https://www.matsuyamajo.jp/event/11-8.html"
     },
     {
       "name": "えひめ・まつやま産業まつり すごいもの博2026",
@@ -2462,20 +2378,6 @@
       "free": false,
       "resv": false,
       "desc": "歴博くらしの植物苑で古典菊を展示。9:30〜16:30、入苑200円・高校生以下無料。",
-      "source": "国立歴史民俗博物館",
-      "url": "https://www.rekihaku.ac.jp/event/2026_plant_kikaku_kiku.html"
-    },
-    {
-      "name": "第326回 観察会「菊の栽培書を読むー菊の防虫対策ー」",
-      "castle": "佐倉城",
-      "pref": "千葉県",
-      "region": "kanto",
-      "type": "体験",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "free": false,
-      "resv": false,
-      "desc": "歴博ガイダンスルームで江戸期の菊の栽培書から防虫法を読み解く。13:30〜15:30、先着90人。",
       "source": "国立歴史民俗博物館",
       "url": "https://www.rekihaku.ac.jp/event/2026_plant_kikaku_kiku.html"
     },
@@ -3360,6 +3262,76 @@
       "desc": "家康館の収蔵品から家康と豊臣氏に関わる史料や武者絵、武具を紹介。大人400円、年末休館あり。",
       "source": "岡崎市観光協会",
       "url": "https://okazaki-kanko.jp/okazaki-park/program/5309"
+    },
+    {
+      "name": "首里城鬼瓦タペストリー制作体験ワークショップ",
+      "castle": "首里城",
+      "pref": "沖縄県",
+      "region": "kyushu",
+      "type": "体験",
+      "free": false,
+      "resv": false,
+      "source": "沖縄美ら島財団（首里城公園）",
+      "start": "2026-11-30",
+      "end": "2026-12-25",
+      "desc": "首里城の鬼瓦を題材にしたタペストリーづくりを首里城公園で体験できる期間限定のワークショップ。",
+      "url": "https://oki-park.jp/shurijo/events/detail/11555"
+    },
+    {
+      "name": "「チャーギで作るクリスマスツリー」ワークショップ",
+      "castle": "首里城",
+      "pref": "沖縄県",
+      "region": "kyushu",
+      "type": "体験",
+      "free": false,
+      "resv": false,
+      "source": "沖縄美ら島財団（首里城公園）",
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "desc": "首里城の建材にもなるイヌマキ（チャーギ）の木を使い、クリスマスツリーを手作りする1日限りの体験。",
+      "url": "https://oki-park.jp/shurijo/events/detail/11541"
+    },
+    {
+      "name": "黎明館学芸講座 第7回「鹿児島城と災害（自然災害と戦災）～西南戦争関連遺跡の紹介を含めて～」",
+      "castle": "鹿児島城",
+      "pref": "鹿児島県",
+      "region": "kyushu",
+      "type": "体験",
+      "free": false,
+      "resv": true,
+      "source": "鹿児島県歴史・美術センター黎明館",
+      "url": "https://www.pref.kagoshima.jp/reimeikan/gakugeikouza.html",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "desc": "鹿児島城が受けた自然災害や戦災の歴史を、西南戦争の関連遺跡とともに学芸員が解説。12/25〜1/15に申込。"
+    },
+    {
+      "name": "黎明館学芸講座 第8回「島津氏と平等寺の関係」",
+      "castle": "鹿児島城",
+      "pref": "鹿児島県",
+      "region": "kyushu",
+      "type": "体験",
+      "free": false,
+      "resv": true,
+      "source": "鹿児島県歴史・美術センター黎明館",
+      "url": "https://www.pref.kagoshima.jp/reimeikan/gakugeikouza.html",
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "desc": "島津氏と平等寺の結びつきを学芸員が解説する黎明館の講座。定員60名、1/8〜1/22に事前申込。"
+    },
+    {
+      "name": "黎明館学芸講座 第9回「黎明館収蔵資料から見る中世島津家（仮）」",
+      "castle": "鹿児島城",
+      "pref": "鹿児島県",
+      "region": "kyushu",
+      "type": "体験",
+      "free": false,
+      "resv": true,
+      "source": "鹿児島県歴史・美術センター黎明館",
+      "url": "https://www.pref.kagoshima.jp/reimeikan/gakugeikouza.html",
+      "start": "2027-02-28",
+      "end": "2027-02-28",
+      "desc": "黎明館の収蔵資料から中世の島津家の歩みをたどる講座。定員60名（多数時抽選）、1/29〜2/12に申込。"
     }
   ]
 }
