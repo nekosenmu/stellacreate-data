@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "events": [
     {
       "name": "天守4階テーマ展示「新収蔵品展」",
@@ -42,34 +42,6 @@
       "desc": "天守2階で、戦国期の今治と豊臣兄弟の関わりをパネルで紹介。大河ドラマに合わせ内容を更新。",
       "source": "今治市（今治城）",
       "url": "https://www.city.imabari.ehime.jp/museum/imabarijo/event/event.html?p=2005"
-    },
-    {
-      "name": "一乗谷城下町～和傘の小道～",
-      "castle": "一乗谷城",
-      "pref": "福井県",
-      "region": "chubu",
-      "type": "展示",
-      "start": "2026-07-17",
-      "end": "2026-11-30",
-      "free": false,
-      "resv": false,
-      "desc": "復原町並に和傘や風鈴を飾る。9時〜17時、和傘の貸出あり。復原町並の入場料が必要。",
-      "source": "ふくいドットコム（福井県観光連盟）",
-      "url": "https://www.fuku-e.com/event/detail_5317.html"
-    },
-    {
-      "name": "デジタルスタンプラリー「みつけて☆ゆめまる」",
-      "castle": "一乗谷城",
-      "pref": "福井県",
-      "region": "chubu",
-      "type": "体験",
-      "start": "2026-07-22",
-      "end": "2026-11-30",
-      "free": true,
-      "resv": false,
-      "desc": "遺跡内14か所のパネルのQRコードをスマホで読みクイズに挑戦。スタンプ数で景品に応募可。",
-      "source": "ふくいドットコム（福井県観光連盟）",
-      "url": "https://www.fuku-e.com/event/detail_8308.html"
     },
     {
       "name": "リアル謎解きゲーム ～葵武将隊と五つの試練～",
@@ -1136,20 +1108,6 @@
       "url": "https://www.city.sendai.jp/museum/shisetsuannai/huyuhaku2026.html"
     },
     {
-      "name": "ナゾトキ散策in千秋公園",
-      "castle": "久保田城",
-      "pref": "秋田県",
-      "region": "tohoku",
-      "type": "体験",
-      "start": "2026-10-10",
-      "end": "2026-11-30",
-      "free": true,
-      "resv": false,
-      "desc": "千秋公園を歩き佐竹氏にちなむ13問の謎を解く。解答用紙は佐竹史料館等で配布、達成で缶バッジ。",
-      "source": "秋田市",
-      "url": "https://www.city.akita.lg.jp/kanko/kanrenshisetsu/1002685/1038837/1053526.html"
-    },
-    {
       "name": "プライム企画展「極東の狩人－阿部祥人が追い求めた氷河期の開拓者たち－」",
       "castle": "山形城",
       "pref": "山形県",
@@ -1400,20 +1358,6 @@
       "desc": "松江歴史館で松江藩士が持っていた全国の城の図面集を展示。一般480円、月曜休館。",
       "source": "松江市",
       "url": "https://www.city.matsue.lg.jp/material/files/group/35/08kaisaigaiyo__gokuhisyokokushirozu.pdf"
-    },
-    {
-      "name": "謎解きスタンプラリー「金沢城デジタル歴史探訪」",
-      "castle": "金沢城",
-      "pref": "石川県",
-      "region": "chubu",
-      "type": "体験",
-      "start": "2026-07-18",
-      "end": "2026-11-30",
-      "free": false,
-      "resv": false,
-      "desc": "金沢城公園内を巡りながら謎を解き、城の歴史をたどるスタンプラリー。11月30日まで。",
-      "source": "石川県（金沢城・兼六園管理事務所）",
-      "url": "https://shiro-niwa.pref.ishikawa.lg.jp/kanazawa-castle/event/9194/"
     },
     {
       "name": "郷土学習講座 第3講「高岡城を中心とした前田氏城郭について」",
@@ -2797,9 +2741,9 @@
       "end": "2027-01-11",
       "free": false,
       "resv": false,
-      "desc": "新春の名古屋城で開く恒例の冬まつり。1月2日から11日まで、名古屋城の入場料が必要。",
-      "source": "名古屋城 公式サイト",
-      "url": "https://www.nagoyajo.city.nagoya.jp/event/all/"
+      "desc": "9時〜16時30分。1/2の初開門や柳生新陰流の演武、正月遊びのほか期間中は西南隅櫓を特別公開。観覧料が必要。",
+      "source": "名古屋市（報道発表）",
+      "url": "https://www.city.nagoya.jp/houdou/3003942/3003950/3006416.html"
     },
     {
       "name": "家康館企画展「館蔵優品展 ～家康公と豊臣氏・三河武士たちの活躍～」",
@@ -3038,6 +2982,48 @@
       "desc": "ボランティアガイドと城山の石垣など遺構を約90分巡る予約制ツアー。ロープウエー代・入城料込み。",
       "source": "山口県観光連盟",
       "url": "https://yamaguchi-tourism.jp/access/detail_19838.html"
+    },
+    {
+      "name": "こども体験教室「まゆ玉飾りを作ろう」",
+      "castle": "川越城",
+      "pref": "埼玉県",
+      "region": "kanto",
+      "type": "体験",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "free": false,
+      "resv": true,
+      "desc": "川越市立博物館で小・中学生がまゆ玉飾りを作る。10時〜12時、100円、定員10人。12/21まで電子申請で抽選。",
+      "source": "川越市立博物館",
+      "url": "https://www.city.kawagoe.saitama.jp/museum/1013715/1015734.html"
+    },
+    {
+      "name": "くらしの植物苑観察会「サザンカの品種の発展とその功労者」",
+      "castle": "佐倉城",
+      "pref": "千葉県",
+      "region": "kanto",
+      "type": "体験",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "free": false,
+      "resv": false,
+      "desc": "歴博くらしの植物苑で、サザンカの品種の移り変わりを専門家と観察する。13時30分〜15時30分、入苑料が必要。",
+      "source": "国立歴史民俗博物館",
+      "url": "https://www.rekihaku.ac.jp/event/2026_plant_kikaku_sazanka.html"
+    },
+    {
+      "name": "小山敬三美術館「小山敬三の富士」展",
+      "castle": "小諸城",
+      "pref": "長野県",
+      "region": "chubu",
+      "type": "展示",
+      "start": "2026-10-17",
+      "end": "2027-04-04",
+      "free": false,
+      "resv": false,
+      "desc": "懐古園内の小山敬三美術館で、画家・小山敬三が晩年に描いた富士の作品を紹介。初公開の作品も。冬季は水曜休館。",
+      "source": "小諸市",
+      "url": "https://www.city.komoro.lg.jp/soshikikarasagasu/kyoikuiinkaijimukyoku/bunkazai_shogaigakushuka/4/2/2/18573.html"
     }
   ]
 }
