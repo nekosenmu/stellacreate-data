@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "events": [
     {
       "name": "天守4階テーマ展示「新収蔵品展」",
@@ -1148,20 +1148,6 @@
       "desc": "天守で初のプロジェクションマッピング。表御門や石垣にも投影し本丸を照らす。17時30分〜21時、12/31〜1/3休み。",
       "source": "広島市",
       "url": "https://www.city.hiroshima.lg.jp/shisei/kouhou/1004010/1045546/1054222/1054696.html"
-    },
-    {
-      "name": "第37回「わたしたちの郷土川越展」",
-      "castle": "川越城",
-      "pref": "埼玉県",
-      "region": "kanto",
-      "type": "展示",
-      "start": "2026-10-31",
-      "end": "2026-12-01",
-      "free": false,
-      "resv": false,
-      "desc": "川越市立博物館ギャラリーで開催。展示は無料だが博物館の入館料（一般200円）が必要。",
-      "source": "川越市立博物館",
-      "url": "https://www.city.kawagoe.saitama.jp/museum/1013715/1019490.html"
     },
     {
       "name": "こども体験教室「お正月飾りを作ろう」",
@@ -3024,6 +3010,76 @@
       "desc": "懐古園内の小山敬三美術館で、画家・小山敬三が晩年に描いた富士の作品を紹介。初公開の作品も。冬季は水曜休館。",
       "source": "小諸市",
       "url": "https://www.city.komoro.lg.jp/soshikikarasagasu/kyoikuiinkaijimukyoku/bunkazai_shogaigakushuka/4/2/2/18573.html"
+    },
+    {
+      "name": "【加賀百万石ウォーク】天宮の城　七尾城（2027年3月）",
+      "castle": "七尾城",
+      "pref": "石川県",
+      "region": "chubu",
+      "type": "体験",
+      "start": "2027-03-01",
+      "end": "2027-03-31",
+      "free": false,
+      "resv": true,
+      "desc": "ボランティアガイドの案内で七尾城跡を歩く春の期間。本丸駐車場集合、3日前までに予約、2,000円。",
+      "source": "ほっと石川旅ねっと（石川県観光連盟）",
+      "url": "https://www.hot-ishikawa.jp/event/detail_21978.html"
+    },
+    {
+      "name": "着物でファッションショー ～子供から大人までモデル募集～",
+      "castle": "駿府城",
+      "pref": "静岡県",
+      "region": "chubu",
+      "type": "体験",
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "free": false,
+      "resv": true,
+      "desc": "着物のモデルが駿府ホリノテラスから紅葉山庭園まで歩き、茶室でお茶会も。13〜16時、モデルは12/23締切。",
+      "source": "駿府城公園",
+      "url": "https://sumpu-castlepark.com/info/archives/3550/"
+    },
+    {
+      "name": "第2回巽閣寄席～笑う門には福来る！新春初笑い～",
+      "castle": "岡崎城",
+      "pref": "愛知県",
+      "region": "chubu",
+      "type": "体験",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "free": true,
+      "resv": false,
+      "desc": "岡崎城公園の巽閣で落語を楽しむ新春の寄席。13時開演、無料で当日先着40名。甘酒のふるまいもある。",
+      "source": "岡崎市観光協会",
+      "url": "https://okazaki-kanko.jp/okazaki-park/program/3035"
+    },
+    {
+      "name": "名古屋城石垣は石の博物館",
+      "castle": "名古屋城",
+      "pref": "愛知県",
+      "region": "chubu",
+      "type": "体験",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "free": false,
+      "resv": true,
+      "desc": "冬まつりの講座。本丸御殿孔雀之間で石垣の石材について学ぶ。10〜12時、35名、500円＋観覧料、要申込。",
+      "source": "名古屋市（報道発表）",
+      "url": "https://www.city.nagoya.jp/houdou/3003942/3003950/3006416.html"
+    },
+    {
+      "name": "名古屋城の石垣用石材と刻印",
+      "castle": "名古屋城",
+      "pref": "愛知県",
+      "region": "chubu",
+      "type": "体験",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "free": true,
+      "resv": true,
+      "desc": "冬まつりの講座。石垣の石材と刻印を本丸御殿孔雀之間で解説。14時〜15時半、35名、無料（観覧料別）、要申込。",
+      "source": "名古屋市（報道発表）",
+      "url": "https://www.city.nagoya.jp/houdou/3003942/3003950/3006416.html"
     }
   ]
 }
