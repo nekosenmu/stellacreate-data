@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "events": [
     {
       "name": "天守4階テーマ展示「新収蔵品展」",
@@ -1456,20 +1456,6 @@
       "desc": "紅葉山庭園の茶室で、呼吸を意識しながら書に向き合う講座。12/3午前、抹茶付き5,500円、10名。",
       "source": "駿府城公園",
       "url": "https://sumpu-castlepark.com/info/archives/3458"
-    },
-    {
-      "name": "特別展「成瀬正虎伝―その生涯と犬山城下町―」",
-      "castle": "犬山城",
-      "pref": "愛知県",
-      "region": "chubu",
-      "type": "展示",
-      "start": "2026-10-28",
-      "end": "2026-12-02",
-      "free": false,
-      "resv": false,
-      "desc": "城とまちミュージアム内の白帝文庫歴史文化館で、犬山城主・成瀬正虎の生涯と城下町の歩みを紹介。",
-      "source": "犬山城白帝文庫",
-      "url": "https://www.inuyamajohb.org/archives/event/tenjikai"
     },
     {
       "name": "重要文化財 西南隅櫓 特別公開（本丸外無料化実証実験）",
