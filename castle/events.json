@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "events": [
     {
       "name": "天守4階テーマ展示「新収蔵品展」",
@@ -1444,20 +1444,6 @@
       "url": "https://sumpu-castlepark.com/info/archives/3530"
     },
     {
-      "name": "秋の書道セラピー講座（第2回）",
-      "castle": "駿府城",
-      "pref": "静岡県",
-      "region": "chubu",
-      "type": "体験",
-      "start": "2026-12-03",
-      "end": "2026-12-03",
-      "free": false,
-      "resv": true,
-      "desc": "紅葉山庭園の茶室で、呼吸を意識しながら書に向き合う講座。12/3午前、抹茶付き5,500円、10名。",
-      "source": "駿府城公園",
-      "url": "https://sumpu-castlepark.com/info/archives/3458"
-    },
-    {
       "name": "重要文化財 西南隅櫓 特別公開（本丸外無料化実証実験）",
       "castle": "名古屋城",
       "pref": "愛知県",
@@ -1521,9 +1507,9 @@
       "type": "体験",
       "start": "2026-12-11",
       "end": "2027-03-14",
-      "free": false,
+      "free": true,
       "resv": false,
-      "desc": "再建60周年企画でRe:valeが期間限定の特別サポーターに。スタンプラリーやグッズ販売を予定、詳細は後日発表。",
+      "desc": "Re:vale企画でクイズ付きスタンプラリー（参加無料・スマホ要）やフォトスポット、グッズ販売。天守は入場料要、12/29〜31休み。",
       "source": "岡山城公式ウェブサイト",
       "url": "https://okayama-castle.jp/5876/"
     },
@@ -2737,12 +2723,12 @@
       "pref": "沖縄県",
       "region": "kyushu",
       "type": "体験",
-      "free": false,
-      "resv": false,
-      "source": "沖縄美ら島財団（首里城公園）",
       "start": "2026-11-30",
       "end": "2026-12-25",
+      "free": false,
+      "resv": false,
       "desc": "首里城の鬼瓦を題材にしたタペストリーづくりを首里城公園で体験できる期間限定のワークショップ。",
+      "source": "沖縄美ら島財団（首里城公園）",
       "url": "https://oki-park.jp/shurijo/events/detail/11555"
     },
     {
@@ -2751,12 +2737,12 @@
       "pref": "沖縄県",
       "region": "kyushu",
       "type": "体験",
-      "free": false,
-      "resv": false,
-      "source": "沖縄美ら島財団（首里城公園）",
       "start": "2026-12-08",
       "end": "2026-12-08",
+      "free": false,
+      "resv": false,
       "desc": "首里城の建材にもなるイヌマキ（チャーギ）の木を使い、クリスマスツリーを手作りする1日限りの体験。",
+      "source": "沖縄美ら島財団（首里城公園）",
       "url": "https://oki-park.jp/shurijo/events/detail/11541"
     },
     {
@@ -2765,13 +2751,13 @@
       "pref": "鹿児島県",
       "region": "kyushu",
       "type": "体験",
-      "free": false,
-      "resv": true,
-      "source": "鹿児島県歴史・美術センター黎明館",
-      "url": "https://www.pref.kagoshima.jp/reimeikan/gakugeikouza.html",
       "start": "2027-01-31",
       "end": "2027-01-31",
-      "desc": "鹿児島城が受けた自然災害や戦災の歴史を、西南戦争の関連遺跡とともに学芸員が解説。12/25〜1/15に申込。"
+      "free": false,
+      "resv": true,
+      "desc": "鹿児島城が受けた自然災害や戦災の歴史を、西南戦争の関連遺跡とともに学芸員が解説。12/25〜1/15に申込。",
+      "source": "鹿児島県歴史・美術センター黎明館",
+      "url": "https://www.pref.kagoshima.jp/reimeikan/gakugeikouza.html"
     },
     {
       "name": "黎明館学芸講座 第8回「島津氏と平等寺の関係」",
@@ -2779,13 +2765,13 @@
       "pref": "鹿児島県",
       "region": "kyushu",
       "type": "体験",
-      "free": false,
-      "resv": true,
-      "source": "鹿児島県歴史・美術センター黎明館",
-      "url": "https://www.pref.kagoshima.jp/reimeikan/gakugeikouza.html",
       "start": "2027-02-07",
       "end": "2027-02-07",
-      "desc": "島津氏と平等寺の結びつきを学芸員が解説する黎明館の講座。定員60名、1/8〜1/22に事前申込。"
+      "free": false,
+      "resv": true,
+      "desc": "島津氏と平等寺の結びつきを学芸員が解説する黎明館の講座。定員60名、1/8〜1/22に事前申込。",
+      "source": "鹿児島県歴史・美術センター黎明館",
+      "url": "https://www.pref.kagoshima.jp/reimeikan/gakugeikouza.html"
     },
     {
       "name": "黎明館学芸講座 第9回「黎明館収蔵資料から見る中世島津家（仮）」",
@@ -2793,13 +2779,13 @@
       "pref": "鹿児島県",
       "region": "kyushu",
       "type": "体験",
-      "free": false,
-      "resv": true,
-      "source": "鹿児島県歴史・美術センター黎明館",
-      "url": "https://www.pref.kagoshima.jp/reimeikan/gakugeikouza.html",
       "start": "2027-02-28",
       "end": "2027-02-28",
-      "desc": "黎明館の収蔵資料から中世の島津家の歩みをたどる講座。定員60名（多数時抽選）、1/29〜2/12に申込。"
+      "free": false,
+      "resv": true,
+      "desc": "黎明館の収蔵資料から中世の島津家の歩みをたどる講座。定員60名（多数時抽選）、1/29〜2/12に申込。",
+      "source": "鹿児島県歴史・美術センター黎明館",
+      "url": "https://www.pref.kagoshima.jp/reimeikan/gakugeikouza.html"
     },
     {
       "name": "旧小峰城太鼓櫓 内部公開",
@@ -3066,6 +3052,62 @@
       "desc": "冬まつりの講座。石垣の石材と刻印を本丸御殿孔雀之間で解説。14時〜15時半、35名、無料（観覧料別）、要申込。",
       "source": "名古屋市（報道発表）",
       "url": "https://www.city.nagoya.jp/houdou/3003942/3003950/3006416.html"
+    },
+    {
+      "name": "和歌山城天守閣 冬のコーナー展示「幕末維新の和歌山城」",
+      "castle": "和歌山城",
+      "pref": "和歌山県",
+      "region": "kinki",
+      "type": "展示",
+      "start": "2026-12-05",
+      "end": "2027-01-24",
+      "free": false,
+      "resv": false,
+      "desc": "天守閣北多門で、幕末維新期の紀州徳川家ゆかりの人物と城との関わりを紹介。入館料で観覧、12/9・12/29〜31休館。",
+      "source": "史跡和歌山城（和歌山市）",
+      "url": "https://wakayamajo.jp/official-event/2060/"
+    },
+    {
+      "name": "火縄銃の演武と居合切り",
+      "castle": "松江城",
+      "pref": "島根県",
+      "region": "chugoku-shikoku",
+      "type": "体験",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "free": true,
+      "resv": false,
+      "desc": "松江歴史館で松江城鉄炮隊が新年の初撃ちを披露し、居合切りも実演。11時・14時から各30分ほど、観覧無料。",
+      "source": "松江歴史館",
+      "url": "https://matsu-reki.jp/event/hinawa/"
+    },
+    {
+      "name": "特別茶席「きはる庵」（初釜）",
+      "castle": "松江城",
+      "pref": "島根県",
+      "region": "chugoku-shikoku",
+      "type": "体験",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "free": false,
+      "resv": true,
+      "desc": "松江歴史館の伝利休茶室で開く初釜の茶席。10〜15時、抹茶2服と限定和菓子で1,500円。予約優先、作法不要。",
+      "source": "松江歴史館",
+      "url": "https://matsu-reki.jp/event/4834/"
+    },
+    {
+      "name": "広島城アカデミック講座・生涯学習支援講座「豊臣政権と広島」",
+      "castle": "広島城",
+      "pref": "広島県",
+      "region": "chugoku-shikoku",
+      "type": "体験",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "free": true,
+      "resv": true,
+      "desc": "広島城主催の連続講演会。研究者3人が秀吉の時代の広島と城を語る。会場は市まちづくり市民交流プラザ、12/6必着で申込。",
+      "source": "広島城 公式サイト",
+      "url": "https://hiroshimacastle.jp/3039/"
     }
   ]
 }
