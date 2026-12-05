@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "events": [
     {
       "name": "天守4階テーマ展示「新収蔵品展」",
@@ -56,20 +56,6 @@
       "desc": "岡崎城公園を巡る謎解き。キット700円を城と家康館で販売、所要約2時間。",
       "source": "岡崎市観光協会",
       "url": "https://okazaki-kanko.jp/okazaki-park/program/5242"
-    },
-    {
-      "name": "秋彩の国宝・彦根城 夜間特別公開",
-      "castle": "彦根城",
-      "pref": "滋賀県",
-      "region": "kinki",
-      "type": "ライトアップ",
-      "start": "2026-09-19",
-      "end": "2026-12-05",
-      "free": false,
-      "resv": false,
-      "desc": "主に土曜の18時〜20時、夜の天守に入れる。表門から入場、大人1,000円。雨天中止あり。",
-      "source": "彦根市",
-      "url": "https://www.city.hikone.lg.jp/shisei/koho/press_release/8/7/30627.html"
     },
     {
       "name": "明石城「櫓特別公開」（秋季）",
@@ -182,20 +168,6 @@
       "desc": "道後公園いこいの広場付近で、日暮れから色とりどりの和傘が水面に映る光の演出を楽しめる。",
       "source": "道後公園（湯築城資料館）",
       "url": "https://dogokouen.jp/10-17%ef%bc%88%e5%9c%9f%ef%bc%89%e3%80%80%e7%ac%ac22%e5%9b%9e%e9%81%93%e5%be%8c%e5%85%ac%e5%9c%92%e6%96%87%e5%8c%96%e3%81%be%e3%81%a4%e3%82%8a%e3%80%8c%e8%a6%b3%e6%9c%88%e7%a5%ad%e3%80%8d/"
-    },
-    {
-      "name": "NAKED meets 二条城 2026",
-      "castle": "二条城",
-      "pref": "京都府",
-      "region": "kinki",
-      "type": "ライトアップ",
-      "start": "2026-10-23",
-      "end": "2026-12-05",
-      "free": false,
-      "resv": false,
-      "desc": "18時〜22時、夜の二条城を光とアートで演出。16歳以上2,000円から、中学生以下無料。",
-      "source": "元離宮二条城",
-      "url": "https://nijo-jocastle.city.kyoto.lg.jp/event/matsuri2026-1/"
     },
     {
       "name": "二条城まつり2026",
@@ -490,20 +462,6 @@
       "desc": "12/5と12/12の閉城後、研究者の解説で大天守を巡り夜食付き。各日10人、5万円。",
       "source": "姫路観光コンベンションビューロー",
       "url": "https://www.himeji-kanko.jp/event/1986/"
-    },
-    {
-      "name": "山本裕康 無伴奏チェロ演奏会＠小田原城天守閣",
-      "castle": "小田原城",
-      "pref": "神奈川県",
-      "region": "kanto",
-      "type": "体験",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "free": false,
-      "resv": true,
-      "desc": "閉館後の天守最上階で初のチェロ演奏会。18時開演、4,000円（入館料込み）。定員に達し完売。",
-      "source": "小田原城",
-      "url": "https://odawaracastle.com/news/concert2026.html"
     },
     {
       "name": "コーナー展示「岡山城再建60周年！ いただきもの・あずかりもの」パート③",
@@ -1556,20 +1514,6 @@
       "url": "https://www.pref.yamanashi.jp/maizou-bnk/event/r8/koufujyouwalking2026.html"
     },
     {
-      "name": "夜の和船運航",
-      "castle": "姫路城",
-      "pref": "兵庫県",
-      "region": "kinki",
-      "type": "体験",
-      "start": "2026-11-20",
-      "end": "2026-12-05",
-      "free": false,
-      "resv": false,
-      "desc": "ライトアップされた姫路城を眺めて内堀を和船で巡る。11/20〜22・27・28、12/4・5の夜に運航。",
-      "source": "Himeji大手前通り・姫路城イルミネーション公式サイト",
-      "url": "https://himeji-illumination.jp/"
-    },
-    {
       "name": "Wonderful Christmas と ランタンナイト SHIZUOKA 2026",
       "castle": "駿府城",
       "pref": "静岡県",
@@ -2298,20 +2242,6 @@
       "url": "https://wakayamajo.jp/official-event/2067/"
     },
     {
-      "name": "まこもを使ったしめ縄づくり",
-      "castle": "松江城",
-      "pref": "島根県",
-      "region": "chugoku-shikoku",
-      "type": "体験",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "free": false,
-      "resv": true,
-      "desc": "松江歴史館の復原長屋で、真菰を使って正月用のしめ縄を作る。10〜12時、定員10名、参加費2,000円。",
-      "source": "松江歴史館",
-      "url": "https://matsu-reki.jp/event/20221203/"
-    },
-    {
       "name": "書き初め",
       "castle": "松江城",
       "pref": "島根県",
@@ -2534,20 +2464,6 @@
       "desc": "早朝7時〜9時に園内で熱気球の競技を行い、無料で観覧できる。雨や強風時は中止。",
       "source": "吉野ヶ里歴史公園",
       "url": "https://www.yoshinogari.jp/event/winter-baloon-festa-4.html"
-    },
-    {
-      "name": "【佐賀大学連携イベント】てのひらやよい物語",
-      "castle": "吉野ケ里",
-      "pref": "佐賀県",
-      "region": "kyushu",
-      "type": "体験",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "free": false,
-      "resv": false,
-      "desc": "佐賀大学と連携し、弥生のムラを小さなテラリウムにして持ち帰る工作。300円、当日先着50名。",
-      "source": "吉野ヶ里歴史公園",
-      "url": "https://www.yoshinogari.jp/event/post-31-3.html"
     },
     {
       "name": "【事前先着申込制】まゆ玉を使った干支飾りづくり",
@@ -3402,6 +3318,48 @@
       "desc": "障害者権利条約批准の日にちなみ、19時30分〜20時30分に天守閣を黄・青・赤の3色で照らす。",
       "source": "小田原城（小田原市）",
       "url": "https://odawaracastle.com/news/color-raitoappu1201.html"
+    },
+    {
+      "name": "世界遺産ツアー（グスク座学＆ツアー）",
+      "castle": "中城城",
+      "pref": "沖縄県",
+      "region": "kyushu",
+      "type": "体験",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "free": true,
+      "resv": true,
+      "desc": "約30分の座学の後、中城城跡を約45分かけて巡る。午前・午後の各回30名、参加無料でWeb予約制。",
+      "source": "首里城正殿完成記念事業（沖縄県）",
+      "url": "https://shurijo-event-2026.jp/"
+    },
+    {
+      "name": "世界遺産ツアー（グスク座学＆ツアー）",
+      "castle": "首里城",
+      "pref": "沖縄県",
+      "region": "kyushu",
+      "type": "体験",
+      "start": "2027-01-15",
+      "end": "2027-01-16",
+      "free": true,
+      "resv": true,
+      "desc": "約30分の座学の後、完成した首里城正殿の内部などを約45分で見学。各回30名、無料でWeb予約制。",
+      "source": "首里城正殿完成記念事業（沖縄県）",
+      "url": "https://shurijo-event-2026.jp/"
+    },
+    {
+      "name": "琉球文化めぐりスタンプラリー／ぶくぶく茶 試飲体験",
+      "castle": "首里城",
+      "pref": "沖縄県",
+      "region": "kyushu",
+      "type": "体験",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "free": true,
+      "resv": false,
+      "desc": "首里杜館で9時〜16時、スタンプラリーやぶくぶく茶の試飲を無料で。予約不要、景品などは数に限り。",
+      "source": "首里城正殿完成記念事業（沖縄県）",
+      "url": "https://shurijo-event-2026.jp/"
     }
   ]
 }
