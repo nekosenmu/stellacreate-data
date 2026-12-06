@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "events": [
     {
       "name": "天守4階テーマ展示「新収蔵品展」",
@@ -44,20 +44,6 @@
       "url": "https://www.city.imabari.ehime.jp/museum/imabarijo/event/event.html?p=2005"
     },
     {
-      "name": "リアル謎解きゲーム ～葵武将隊と五つの試練～",
-      "castle": "岡崎城",
-      "pref": "愛知県",
-      "region": "chubu",
-      "type": "体験",
-      "start": "2026-08-07",
-      "end": "2026-12-06",
-      "free": false,
-      "resv": false,
-      "desc": "岡崎城公園を巡る謎解き。キット700円を城と家康館で販売、所要約2時間。",
-      "source": "岡崎市観光協会",
-      "url": "https://okazaki-kanko.jp/okazaki-park/program/5242"
-    },
-    {
       "name": "明石城「櫓特別公開」（秋季）",
       "castle": "明石城",
       "pref": "兵庫県",
@@ -70,34 +56,6 @@
       "desc": "土日祝の10時〜16時、重要文化財の坤櫓の内部を公開。雨天は中止の場合あり。",
       "source": "明石観光協会",
       "url": "https://www.yokoso-akashi.jp/facility/2684"
-    },
-    {
-      "name": "企画展「大河内城の戦いと蒲生氏郷～織田軍の南勢侵攻～」",
-      "castle": "松阪城",
-      "pref": "三重県",
-      "region": "kinki",
-      "type": "展示",
-      "start": "2026-09-19",
-      "end": "2026-12-06",
-      "free": false,
-      "resv": false,
-      "desc": "松坂城跡にある歴史民俗資料館で、織田軍の南伊勢侵攻と蒲生氏郷を紹介。大人150円。",
-      "source": "松阪市",
-      "url": "https://www.city.matsusaka.mie.jp/site/rekisiminzoku/rekimin-kikakuten.html"
-    },
-    {
-      "name": "企画展「土佐藩と山内家 ―土佐20万石の260年―」",
-      "castle": "高知城",
-      "pref": "高知県",
-      "region": "chugoku-shikoku",
-      "type": "展示",
-      "start": "2026-09-19",
-      "end": "2026-12-06",
-      "free": false,
-      "resv": false,
-      "desc": "高知城歴史博物館で、山内家伝来の品や重要文化財の長宗我部地検帳などを展示。一般800円。",
-      "source": "高知県立高知城歴史博物館",
-      "url": "https://www.kochi-johaku.jp/exhibition/8916/"
     },
     {
       "name": "発掘調査の様子を公開中！（本丸御殿「奥」）",
@@ -170,20 +128,6 @@
       "url": "https://dogokouen.jp/10-17%ef%bc%88%e5%9c%9f%ef%bc%89%e3%80%80%e7%ac%ac22%e5%9b%9e%e9%81%93%e5%be%8c%e5%85%ac%e5%9c%92%e6%96%87%e5%8c%96%e3%81%be%e3%81%a4%e3%82%8a%e3%80%8c%e8%a6%b3%e6%9c%88%e7%a5%ad%e3%80%8d/"
     },
     {
-      "name": "二条城まつり2026",
-      "castle": "二条城",
-      "pref": "京都府",
-      "region": "kinki",
-      "type": "祭り・パレード",
-      "start": "2026-10-23",
-      "end": "2026-12-06",
-      "free": false,
-      "resv": false,
-      "desc": "二条城の秋の催し。期間中、紅葉スタンプラリーや文化体験、ステージなどを日替わりで行う。",
-      "source": "元離宮二条城",
-      "url": "https://nijo-jocastle.city.kyoto.lg.jp/event/matsuri2026/"
-    },
-    {
       "name": "企画展「彦根藩御用絵師 佐竹永海 ―谷文晁 最後の高弟―」",
       "castle": "彦根城",
       "pref": "滋賀県",
@@ -226,20 +170,6 @@
       "url": "https://www.hirado-net.com/topics/detail.php?id=24"
     },
     {
-      "name": "特別展「富野由悠季の原点―小田原から宇宙へ―」",
-      "castle": "小田原城",
-      "pref": "神奈川県",
-      "region": "kanto",
-      "type": "展示",
-      "start": "2026-11-06",
-      "end": "2026-12-06",
-      "free": false,
-      "resv": false,
-      "desc": "天守閣4階展示室と5階の一部で、小田原ゆかりのアニメ監督の原点を紹介。",
-      "source": "小田原城 公式サイト",
-      "url": "https://odawaracastle.com/news/tominoten.html"
-    },
-    {
       "name": "第5回道後公園野外アート展「アートは宇宙だ」",
       "castle": "湯築城",
       "pref": "愛媛県",
@@ -266,34 +196,6 @@
       "desc": "佐賀城本丸歴史館の御小書院で、御殿の「奥」や藩の庭園に関する古文書・絵図を紹介。観覧無料。",
       "source": "佐賀県立佐賀城本丸歴史館",
       "url": "https://saga-museum.jp/sagajou/exhibition/limited/2026/10/005027.html"
-    },
-    {
-      "name": "二之丸光の庭園",
-      "castle": "松山城",
-      "pref": "愛媛県",
-      "region": "chugoku-shikoku",
-      "type": "ライトアップ",
-      "start": "2026-11-13",
-      "end": "2026-12-06",
-      "free": false,
-      "resv": false,
-      "desc": "二之丸史跡庭園を光で演出。11〜12月の週末・祝日の計10日、17時〜21時。大人200円。",
-      "source": "松山城（松山市）",
-      "url": "https://www.matsuyamajo.jp/event/ninomaru/11-6.html"
-    },
-    {
-      "name": "【好古園】紅葉会",
-      "castle": "姫路城",
-      "pref": "兵庫県",
-      "region": "kinki",
-      "type": "ライトアップ",
-      "start": "2026-11-17",
-      "end": "2026-12-06",
-      "free": false,
-      "resv": false,
-      "desc": "姫路城西御屋敷跡の好古園で紅葉を夜間ライトアップ。20時まで開園、大人400円。",
-      "source": "姫路観光コンベンションビューロー",
-      "url": "https://www.himeji-kanko.jp/event/2032/"
     },
     {
       "name": "障壁画 展示収蔵館 原画公開「華麗なる宴の場 ～黒書院 一の間・二の間～」",
@@ -380,20 +282,6 @@
       "url": "https://www.city.fukuyama.hiroshima.jp/koho-detail02/koho-202611/412681.html"
     },
     {
-      "name": "佐賀城本丸御殿\"奥\"エリア 知ろうウィーク！",
-      "castle": "佐賀城",
-      "pref": "佐賀県",
-      "region": "kyushu",
-      "type": "祭り・パレード",
-      "start": "2026-11-28",
-      "end": "2026-12-06",
-      "free": true,
-      "resv": false,
-      "desc": "本丸御殿「奥」をテーマに歴史ショー、マルシェ、AR体験、講演会などを開催。茶会は有料。",
-      "source": "佐賀県立佐賀城本丸歴史館",
-      "url": "https://saga-museum.jp/sagajou/event/005019.html"
-    },
-    {
       "name": "吉野ヶ里 光の響",
       "castle": "吉野ケ里",
       "pref": "佐賀県",
@@ -420,20 +308,6 @@
       "desc": "板野郡吹田村を例に、阿波の村をまとめた庄屋の姿を紹介する徳島城博物館の冬の企画展。",
       "source": "徳島市（徳島城博物館）",
       "url": "https://www.city.tokushima.tokushima.jp/johaku/tokubetsutenji/index.html"
-    },
-    {
-      "name": "令和8年秋季皇居乾通り一般公開",
-      "castle": "江戸城",
-      "pref": "東京都",
-      "region": "kanto",
-      "type": "体験",
-      "start": "2026-11-28",
-      "end": "2026-12-06",
-      "free": true,
-      "resv": false,
-      "desc": "皇居の坂下門から乾門まで乾通りを歩ける秋の一般公開。入場9時〜15時、手荷物検査あり。",
-      "source": "宮内庁",
-      "url": "https://www.kunaicho.go.jp/visit/event/inuidori/inui-r08aki.html"
     },
     {
       "name": "干支（ひつじ）の色付け",
@@ -476,20 +350,6 @@
       "desc": "シリーズ第3弾。天守2階で寄贈・寄託資料を並べ、再建後60年の歩みをたどる。天守入場料が必要。",
       "source": "岡山城公式ウェブサイト",
       "url": "https://okayama-castle.jp/5481/"
-    },
-    {
-      "name": "吉野ヶ里夢ロマン軽トラ市",
-      "castle": "吉野ケ里",
-      "pref": "佐賀県",
-      "region": "kyushu",
-      "type": "グルメ・物産",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "free": true,
-      "resv": false,
-      "desc": "東口の大型駐車場に農産物や海産物、工芸品の軽トラが並ぶ朝市。8時〜11時30分。",
-      "source": "吉野ヶ里歴史公園",
-      "url": "https://www.yoshinogari.jp/event/keitoraichi202508-7.html"
     },
     {
       "name": "テーマ展「井伊家の家紋 ―橘と井桁―」",
@@ -1374,20 +1234,6 @@
       "url": "https://sumpu-castlepark.com/info/archives/3541"
     },
     {
-      "name": "紅葉山庭園 茶室「紅葉のランチ会」",
-      "castle": "駿府城",
-      "pref": "静岡県",
-      "region": "chubu",
-      "type": "グルメ・物産",
-      "start": "2026-12-04",
-      "end": "2026-12-06",
-      "free": false,
-      "resv": true,
-      "desc": "紅葉山庭園の茶室で紅葉を眺めつつ季節の料理を味わう昼食会。4,000円、各回抽選（11/20締切）。",
-      "source": "駿府城公園",
-      "url": "https://sumpu-castlepark.com/info/archives/3530"
-    },
-    {
       "name": "重要文化財 西南隅櫓 特別公開（本丸外無料化実証実験）",
       "castle": "名古屋城",
       "pref": "愛知県",
@@ -1710,20 +1556,6 @@
       "url": "https://www.biwako-visitors.jp/event/detail/32005/"
     },
     {
-      "name": "小田原城天守閣 カラーライトアップ（富野由悠季展PR）",
-      "castle": "小田原城",
-      "pref": "神奈川県",
-      "region": "kanto",
-      "type": "ライトアップ",
-      "start": "2026-12-04",
-      "end": "2026-12-06",
-      "free": true,
-      "resv": false,
-      "desc": "特別展にちなみ天守閣を青・赤・黄の3色で照らす。19:30〜20:30、外から自由に見られる。",
-      "source": "小田原城 公式サイト",
-      "url": "https://odawaracastle.com/news/color-raitoappu1112.html"
-    },
-    {
       "name": "企画展2「かくは宮川 ―昭和を彩る弘前の百貨店―」",
       "castle": "弘前城",
       "pref": "青森県",
@@ -1752,20 +1584,6 @@
       "url": "https://www.city.kumamoto.jp/kiji00373712/index.html"
     },
     {
-      "name": "寛永行幸四百年祭 寛永行幸再現行列",
-      "castle": "二条城",
-      "pref": "京都府",
-      "region": "kinki",
-      "type": "祭り・パレード",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "free": false,
-      "resv": false,
-      "desc": "12/6、時代装束の約330人が京都御苑から約3kmを歩き、14時半頃に二条城東大手門へ到着する再現行列。",
-      "source": "京都府（寛永行幸四百年祭）",
-      "url": "https://www.pref.kyoto.jp/kaneigyoko/entrystart.html"
-    },
-    {
       "name": "ミニ展示「伊賀衆から伊賀者へ-集団から個人への移り変わり-」（前期）",
       "castle": "伊賀上野城",
       "pref": "三重県",
@@ -1778,20 +1596,6 @@
       "desc": "城跡の上野公園にある伊賀流忍者博物館で、伊賀衆が藤堂藩の伊賀者となる過程を紹介。前期は大坂の陣の旗も。",
       "source": "観光三重（三重県観光連盟）",
       "url": "https://www.kankomie.or.jp/event/43986"
-    },
-    {
-      "name": "とっとりの藩と城 歴史・自然史・美術工芸【第9期】",
-      "castle": "鳥取城",
-      "pref": "鳥取県",
-      "region": "chugoku-shikoku",
-      "type": "展示",
-      "start": "2026-10-07",
-      "end": "2026-12-06",
-      "free": false,
-      "resv": false,
-      "desc": "鳥取城跡の県立博物館で、藩政資料や池田家の大名道具、久松山の自然史資料を紹介。一般180円。",
-      "source": "鳥取県立博物館（鳥取県）",
-      "url": "https://www.pref.tottori.lg.jp/hantosiro9/"
     },
     {
       "name": "小田原城天守閣カラーライトアップ（小田原市制記念日）",
@@ -2074,20 +1878,6 @@
       "url": "https://www.himeji-kanko.jp/event/2027/"
     },
     {
-      "name": "【好古園】雑草いけばな展－歳月をつむいで－",
-      "castle": "姫路城",
-      "pref": "兵庫県",
-      "region": "kinki",
-      "type": "展示",
-      "start": "2026-12-02",
-      "end": "2026-12-06",
-      "free": false,
-      "resv": false,
-      "desc": "好古園の活水軒などで雑草を使ったいけばなを展示。9〜20時（最終日15時まで）、入園料が必要。",
-      "source": "姫路観光コンベンションビューロー",
-      "url": "https://www.himeji-kanko.jp/event/2042/"
-    },
-    {
       "name": "【姫路城三の丸広場】令和9年姫路市消防出初式",
       "castle": "姫路城",
       "pref": "兵庫県",
@@ -2114,34 +1904,6 @@
       "desc": "城郭研究室の案内で城内の遺構や石垣を見て回る。10〜12時、100円、定員30人、12/21締切。",
       "source": "姫路観光コンベンションビューロー",
       "url": "https://www.himeji-kanko.jp/event/2047/"
-    },
-    {
-      "name": "【姫路城】和船運行（昼の便）",
-      "castle": "姫路城",
-      "pref": "兵庫県",
-      "region": "kinki",
-      "type": "体験",
-      "start": "2026-03-20",
-      "end": "2026-12-06",
-      "free": false,
-      "resv": false,
-      "desc": "姫路城の内堀を和船で巡る昼の便。12/6までは毎日運航、大人2,000円、当日現地受付。",
-      "source": "姫路観光コンベンションビューロー",
-      "url": "https://www.himeji-kanko.jp/event/1877/"
-    },
-    {
-      "name": "第28回 ロハスミーツ明石",
-      "castle": "明石城",
-      "pref": "兵庫県",
-      "region": "kinki",
-      "type": "グルメ・物産",
-      "start": "2026-11-28",
-      "end": "2026-12-06",
-      "free": true,
-      "resv": false,
-      "desc": "明石公園の西芝生広場に手作り雑貨やキッチンカーが集まる。11/28・29、12/5・6の10〜16時。",
-      "source": "兵庫県立明石公園",
-      "url": "https://hyogo-akashipark.jp/lohasmeets28/"
     },
     {
       "name": "竹田城跡 冬季特別ガイドツアー",
@@ -2284,20 +2046,6 @@
       "url": "https://castle.kumamoto-guide.jp/illumination/"
     },
     {
-      "name": "大洲城「武将なりきり体験」",
-      "castle": "大洲城",
-      "pref": "愛媛県",
-      "region": "chugoku-shikoku",
-      "type": "体験",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "free": false,
-      "resv": true,
-      "desc": "甲冑を着て武将気分を味わう体験。各日3回・1回2名までの予約制で1,500円（入城料別）。この回で一時休止。",
-      "source": "大洲城公式ウェブサイト",
-      "url": "https://ozucastle.jp/news/1940/"
-    },
-    {
       "name": "小田原城天守閣カラーライトアップ（北朝鮮人権侵害問題啓発週間）",
       "castle": "小田原城",
       "pref": "神奈川県",
@@ -2310,20 +2058,6 @@
       "desc": "啓発週間に合わせ、天守閣を青色に照らす。19時30分〜20時30分、外から自由に見られる。",
       "source": "小田原城 公式サイト",
       "url": "https://odawaracastle.com/news/color-raitoappu1112.html"
-    },
-    {
-      "name": "愛媛おいも万博2026",
-      "castle": "松山城",
-      "pref": "愛媛県",
-      "region": "chugoku-shikoku",
-      "type": "グルメ・物産",
-      "start": "2026-12-04",
-      "end": "2026-12-06",
-      "free": false,
-      "resv": false,
-      "desc": "城山公園堀之内地区の管理広場で開くさつまいもがテーマの催し。4日は10時、5・6日は9時30分から。",
-      "source": "松山城（松山市）",
-      "url": "https://www.matsuyamajo.jp/event/horinouchi/12-1.html"
     },
     {
       "name": "市民歴史文化講座「そこどこや」宇和島城天守すす払い・正月飾り付け",
@@ -2760,20 +2494,6 @@
       "url": "https://hachinohe-city-museum.jp/event/%e5%8f%b2%e8%b7%a1%e6%a0%b9%e5%9f%8e%e3%83%bb%e3%81%88%e3%82%93%e3%81%b6%e3%82%8a%e5%85%ac%e6%bc%94/"
     },
     {
-      "name": "手しごと市かおりも",
-      "castle": "盛岡城",
-      "pref": "岩手県",
-      "region": "tohoku",
-      "type": "グルメ・物産",
-      "start": "2026-12-04",
-      "end": "2026-12-06",
-      "free": false,
-      "resv": false,
-      "desc": "盛岡城跡公園そばのもりおか歴史文化館1階に手仕事の作家が集まり、作品を展示販売する3日間の市。",
-      "source": "もりおか歴史文化館",
-      "url": "https://www.morireki.jp/event_info/"
-    },
-    {
       "name": "プレイミュージアムイベント「ミニ屛風をつくろう」",
       "castle": "仙台城",
       "pref": "宮城県",
@@ -3010,20 +2730,6 @@
       "desc": "広島城主催の連続講演会。研究者3人が秀吉の時代の広島と城を語る。会場は市まちづくり市民交流プラザ、12/6必着で申込。",
       "source": "広島城 公式サイト",
       "url": "https://hiroshimacastle.jp/3039/"
-    },
-    {
-      "name": "令和8年度 書の講座生展",
-      "castle": "徳島城",
-      "pref": "徳島県",
-      "region": "chugoku-shikoku",
-      "type": "展示",
-      "start": "2026-12-03",
-      "end": "2026-12-06",
-      "free": true,
-      "resv": false,
-      "desc": "徳島城博物館の和室で、講座生が伊勢物語の和歌を題材に書いた作品を展示。観覧無料（入館料は別）。",
-      "source": "徳島市（徳島城博物館）",
-      "url": "https://www.city.tokushima.tokushima.jp/johaku/moyoushimono/R08_syonokouza.html"
     },
     {
       "name": "新春踊り初め",
@@ -3344,20 +3050,6 @@
       "free": true,
       "resv": true,
       "desc": "約30分の座学の後、完成した首里城正殿の内部などを約45分で見学。各回30名、無料でWeb予約制。",
-      "source": "首里城正殿完成記念事業（沖縄県）",
-      "url": "https://shurijo-event-2026.jp/"
-    },
-    {
-      "name": "琉球文化めぐりスタンプラリー／ぶくぶく茶 試飲体験",
-      "castle": "首里城",
-      "pref": "沖縄県",
-      "region": "kyushu",
-      "type": "体験",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "free": true,
-      "resv": false,
-      "desc": "首里杜館で9時〜16時、スタンプラリーやぶくぶく茶の試飲を無料で。予約不要、景品などは数に限り。",
       "source": "首里城正殿完成記念事業（沖縄県）",
       "url": "https://shurijo-event-2026.jp/"
     }
