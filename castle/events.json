@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "events": [
     {
       "name": "天守4階テーマ展示「新収蔵品展」",
@@ -72,20 +72,6 @@
       "url": "https://saga-museum.jp/sagajou/event/005011.html"
     },
     {
-      "name": "【加賀百万石ウォーク】天宮の城　七尾城",
-      "castle": "七尾城",
-      "pref": "石川県",
-      "region": "chubu",
-      "type": "体験",
-      "start": "2026-10-01",
-      "end": "2026-12-07",
-      "free": false,
-      "resv": true,
-      "desc": "観光ボランティアガイドと七尾城跡を巡る。本丸駐車場集合、3日前までに予約、2,000円。",
-      "source": "ほっと石川旅ねっと（石川県観光連盟）",
-      "url": "https://www.hot-ishikawa.jp/event/detail_21978.html"
-    },
-    {
       "name": "企画展「岩村城を掘る」",
       "castle": "岩村城",
       "pref": "岐阜県",
@@ -126,20 +112,6 @@
       "desc": "道後公園いこいの広場付近で、日暮れから色とりどりの和傘が水面に映る光の演出を楽しめる。",
       "source": "道後公園（湯築城資料館）",
       "url": "https://dogokouen.jp/10-17%ef%bc%88%e5%9c%9f%ef%bc%89%e3%80%80%e7%ac%ac22%e5%9b%9e%e9%81%93%e5%be%8c%e5%85%ac%e5%9c%92%e6%96%87%e5%8c%96%e3%81%be%e3%81%a4%e3%82%8a%e3%80%8c%e8%a6%b3%e6%9c%88%e7%a5%ad%e3%80%8d/"
-    },
-    {
-      "name": "企画展「彦根藩御用絵師 佐竹永海 ―谷文晁 最後の高弟―」",
-      "castle": "彦根城",
-      "pref": "滋賀県",
-      "region": "kinki",
-      "type": "展示",
-      "start": "2026-10-23",
-      "end": "2026-12-07",
-      "free": false,
-      "resv": false,
-      "desc": "彦根城博物館で、彦根藩の御用絵師・佐竹永海の作品を紹介。観覧は有料。",
-      "source": "彦根城博物館",
-      "url": "https://hikone-castle-museum.jp/exhibition/21388.html"
     },
     {
       "name": "チームラボ 福岡城跡 光ノ祭 2026-2027",
@@ -3052,6 +3024,48 @@
       "desc": "約30分の座学の後、完成した首里城正殿の内部などを約45分で見学。各回30名、無料でWeb予約制。",
       "source": "首里城正殿完成記念事業（沖縄県）",
       "url": "https://shurijo-event-2026.jp/"
+    },
+    {
+      "name": "松本城プロジェクションマッピング 拍子木づくりワークショップ",
+      "castle": "松本城",
+      "pref": "長野県",
+      "region": "chubu",
+      "type": "体験",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "free": false,
+      "resv": true,
+      "desc": "点灯式の日の15〜17時、松本城公園で拍子木に色を塗る体験。500円、先着40人で要申込。",
+      "source": "松本市（城下町松本フェスタ組織委員会）",
+      "url": "https://www.city.matsumoto.nagano.jp/soshiki/76/218880.html"
+    },
+    {
+      "name": "新春書初め",
+      "castle": "松本城",
+      "pref": "長野県",
+      "region": "chubu",
+      "type": "体験",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "free": false,
+      "resv": false,
+      "desc": "元日の10:30と13:00の2回、本丸庭園で書初めができる。各回100人、道具は貸出。雨雪時は中止。",
+      "source": "国宝松本城（松本城管理事務所）",
+      "url": "https://www.matsumoto-castle.jp/topics/7466.html"
+    },
+    {
+      "name": "第473回 歴博講演会「在外日本資料から見える《世界》」",
+      "castle": "佐倉城",
+      "pref": "千葉県",
+      "region": "kanto",
+      "type": "体験",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "free": true,
+      "resv": false,
+      "desc": "佐倉城跡に建つ国立歴史民俗博物館の講堂で13:00〜15:00。無料・申込不要、先着240人。",
+      "source": "国立歴史民俗博物館",
+      "url": "https://www.rekihaku.ac.jp/event/2027_kouen_473.html"
     }
   ]
 }
