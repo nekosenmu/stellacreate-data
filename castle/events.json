@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "events": [
     {
       "name": "天守4階テーマ展示「新収蔵品展」",
@@ -1514,20 +1514,6 @@
       "url": "https://www.pref.kagoshima.jp/reimeikan/r8kouenkaic.html"
     },
     {
-      "name": "安土城築城450年企画ハイキング 信長がひらいた街道をゆく",
-      "castle": "安土城",
-      "pref": "滋賀県",
-      "region": "kinki",
-      "type": "体験",
-      "start": "2026-12-09",
-      "end": "2026-12-09",
-      "free": false,
-      "resv": false,
-      "desc": "近江八幡駅から街道を歩き安土城へ立ち寄るガイド付きハイキング。9:40集合、参加費500円。",
-      "source": "びわこビジターズビューロー",
-      "url": "https://www.biwako-visitors.jp/event/detail/32005/"
-    },
-    {
       "name": "企画展2「かくは宮川 ―昭和を彩る弘前の百貨店―」",
       "castle": "弘前城",
       "pref": "青森県",
@@ -2265,9 +2251,9 @@
       "end": "2027-01-11",
       "free": false,
       "resv": false,
-      "desc": "ライトアップされた夜の天守や竹灯りの城内を巡る3日間限定の公開。18時〜21時、大人1,000円。",
-      "source": "滋賀県・びわこビジターズビューロー",
-      "url": "https://kyodonewsprwire.jp/release/202611261110"
+      "desc": "天守などのライトアップに忍者演舞やライブ、ひこにゃんの夜の城内散歩も。18〜21時、大人1,000円。",
+      "source": "滋賀県",
+      "url": "https://www.pref.shiga.lg.jp/sa00/35262.html"
     },
     {
       "name": "除夜の鐘をつく集い",
