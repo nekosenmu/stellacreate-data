@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "events": [
     {
       "name": "天守4階テーマ展示「新収蔵品展」",
@@ -249,9 +249,9 @@
       "end": "2027-01-24",
       "free": false,
       "resv": false,
-      "desc": "福山城博物館が新しく収蔵した資料をまとめて紹介する冬の企画展。9〜17時、月曜休館。",
-      "source": "福山市",
-      "url": "https://www.city.fukuyama.hiroshima.jp/koho-detail02/koho-202611/412681.html"
+      "desc": "福山城博物館で新収蔵資料を紹介。藤井松林ら福山藩ゆかりの絵師の作品や藩主の書画など。一般500円。",
+      "source": "福山城 公式サイト",
+      "url": "https://fukuyamajo.jp/event/4356/"
     },
     {
       "name": "吉野ヶ里 光の響",
@@ -291,7 +291,7 @@
       "end": "2026-12-28",
       "free": false,
       "resv": true,
-      "desc": "岡山城備前焼工房で、素焼きの未の置物に色を付ける。1体700円、計150体、電話などで予約。",
+      "desc": "岡山城備前焼工房で、素焼きの未の置物に色を付ける。1体700円・予約制だが、すでに定員に達した。",
       "source": "岡山城",
       "url": "https://okayama-castle.jp/5852/"
     },
@@ -1300,8 +1300,8 @@
       "free": true,
       "resv": false,
       "desc": "福山城の鏡櫓文書館で、阿部正弘ら4代の藩主に仕えた兵学者・江木鰐水を紹介。前期・後期制、観覧無料。",
-      "source": "福山市",
-      "url": "https://www.city.fukuyama.hiroshima.jp/koho-detail02/koho-202610/410164.html"
+      "source": "福山城 公式サイト",
+      "url": "https://fukuyamajo.jp/event/4371/"
     },
     {
       "name": "五稜星の夢（ほしのゆめ）イルミネーション",
@@ -1971,7 +1971,7 @@
       "end": "2027-01-02",
       "free": true,
       "resv": true,
-      "desc": "松江歴史館で書道の先生に習いながら書き初めをする。1回30分・5名で道具は館が用意。12/1から電話で先着受付。",
+      "desc": "松江歴史館で書道の先生に習いながら書き初めをする。1回30分・5名、道具は館が用意。予約は定員に達した。",
       "source": "松江歴史館",
       "url": "https://matsu-reki.jp/event/20230102/"
     },
@@ -2030,20 +2030,6 @@
       "desc": "宇和島城天守で年末のすす払いと正月飾りの飾り付けを手伝う講座。8時〜10時、定員20名で多数なら抽選。",
       "source": "宇和島市",
       "url": "https://www.city.uwajima.ehime.jp/event/branding/sokodokoya-r8.html"
-    },
-    {
-      "name": "宇和島城天守カラーライトアップ（人権週間）",
-      "castle": "宇和島城",
-      "pref": "愛媛県",
-      "region": "chugoku-shikoku",
-      "type": "ライトアップ",
-      "start": "2026-12-04",
-      "end": "2026-12-10",
-      "free": true,
-      "resv": false,
-      "desc": "人権週間にあわせ、宇和島城天守をレインボーカラーで照らす。点灯は日没から22時まで。",
-      "source": "宇和島市",
-      "url": "https://www.city.uwajima.ehime.jp/site/uwajima-jo/r8-castlelightup.html"
     },
     {
       "name": "新春を寿ぐ お正月の会",
@@ -2671,7 +2657,7 @@
       "end": "2026-12-20",
       "free": true,
       "resv": true,
-      "desc": "広島城主催の連続講演会。研究者3人が秀吉の時代の広島と城を語る。会場は市まちづくり市民交流プラザ、12/6必着で申込。",
+      "desc": "研究者3人が秀吉の時代の広島と城を語る講演会。会場は市まちづくり市民交流プラザ。申込受付は終了。",
       "source": "広島城 公式サイト",
       "url": "https://hiroshimacastle.jp/3039/"
     },
@@ -3038,6 +3024,62 @@
       "desc": "佐倉城跡に建つ国立歴史民俗博物館の講堂で13:00〜15:00。無料・申込不要、先着240人。",
       "source": "国立歴史民俗博物館",
       "url": "https://www.rekihaku.ac.jp/event/2027_kouen_473.html"
+    },
+    {
+      "name": "クリスマス間近の夜に和歌山城の歴史を学ぼう",
+      "castle": "和歌山城",
+      "pref": "和歌山県",
+      "region": "kinki",
+      "type": "体験",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "free": false,
+      "resv": true,
+      "desc": "夜の天守で学芸員が展示や築城の歴史を親子向けに解説。18時半〜、1組500円＋入場料、12/16まで申込・抽選。",
+      "source": "和歌山城 公式サイト",
+      "url": "https://wakayamajo.jp/official-event/2117/"
+    },
+    {
+      "name": "家族でお城歩き―松江城入門―",
+      "castle": "松江城",
+      "pref": "島根県",
+      "region": "chugoku-shikoku",
+      "type": "体験",
+      "start": "2027-03-22",
+      "end": "2027-03-22",
+      "free": true,
+      "resv": true,
+      "desc": "親子で天守まで歩き、石垣や守りの工夫を学ぶ松江歴史館の催し。13時〜、無料、2/28までに申込・抽選。",
+      "source": "松江歴史館",
+      "url": "https://matsu-reki.jp/event/2027shirowalk/"
+    },
+    {
+      "name": "「安芸ひろしま戦国絵巻」第二回「厳島の戦い」",
+      "castle": "広島城",
+      "pref": "広島県",
+      "region": "chugoku-shikoku",
+      "type": "祭り・パレード",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "free": true,
+      "resv": false,
+      "desc": "安芸ひろしま武将隊が厳島の戦いを題材に演じる戦国劇。13時半から二の丸で上演、予約不要・無料。",
+      "source": "広島城 公式サイト",
+      "url": "https://hiroshimacastle.jp/3203/"
+    },
+    {
+      "name": "広島城三の丸「暮らし彩り市」",
+      "castle": "広島城",
+      "pref": "広島県",
+      "region": "chugoku-shikoku",
+      "type": "グルメ・物産",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "free": true,
+      "resv": false,
+      "desc": "三の丸に雑貨・古着・器・飲食の店が並ぶ市。10〜16時、入場無料。13日は無料の相撲体験もある。",
+      "source": "広島城三の丸 公式サイト",
+      "url": "https://sannomaru.hiroshimacastle.jp/930/"
     }
   ]
 }
