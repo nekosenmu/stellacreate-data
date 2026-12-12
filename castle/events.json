@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "events": [
     {
       "name": "天守4階テーマ展示「新収蔵品展」",
@@ -296,20 +296,6 @@
       "url": "https://okayama-castle.jp/5852/"
     },
     {
-      "name": "第5回姫路城プレミアムナイトツアー",
-      "castle": "姫路城",
-      "pref": "兵庫県",
-      "region": "kinki",
-      "type": "体験",
-      "start": "2026-12-05",
-      "end": "2026-12-12",
-      "free": false,
-      "resv": true,
-      "desc": "12/5と12/12の閉城後、研究者の解説で大天守を巡り夜食付き。各日10人、5万円。",
-      "source": "姫路観光コンベンションビューロー",
-      "url": "https://www.himeji-kanko.jp/event/1986/"
-    },
-    {
       "name": "コーナー展示「岡山城再建60周年！ いただきもの・あずかりもの」パート③",
       "castle": "岡山城",
       "pref": "岡山県",
@@ -364,20 +350,6 @@
       "desc": "大規模修理中の天守に期間限定で入城でき、内部の一部を見学できる。",
       "source": "丸岡城 公式サイト",
       "url": "https://maruoka-castle.jp/news/20260731-333/"
-    },
-    {
-      "name": "なりきり衣装体験",
-      "castle": "佐賀城",
-      "pref": "佐賀県",
-      "region": "kyushu",
-      "type": "体験",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "free": true,
-      "resv": false,
-      "desc": "毎月第2土曜、佐賀城本丸歴史館で打掛や裃、甲冑を着て撮影できる。10時30分〜と13時30分〜。",
-      "source": "佐賀県立佐賀城本丸歴史館",
-      "url": "https://saga-museum.jp/sagajou/event/004899.html"
     },
     {
       "name": "森のめぐみのリースづくり",
@@ -730,20 +702,6 @@
       "url": "https://www.love-marugame.jp/event/12909"
     },
     {
-      "name": "第8回 名古屋城本丸御殿すす払い",
-      "castle": "名古屋城",
-      "pref": "愛知県",
-      "region": "chubu",
-      "type": "体験",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "free": true,
-      "resv": true,
-      "desc": "本丸御殿のすす払いに参加できる。13:30〜16:00、定員約30名。11/29まで申込（入場料は別途）。",
-      "source": "名古屋市",
-      "url": "https://www.city.nagoya.jp/houdou/3003942/3003949/3005971.html"
-    },
-    {
       "name": "新春祝賀特別公開",
       "castle": "松本城",
       "pref": "長野県",
@@ -924,20 +882,6 @@
       "desc": "天守で初のプロジェクションマッピング。表御門や石垣にも投影し本丸を照らす。17時30分〜21時、12/31〜1/3休み。",
       "source": "広島市",
       "url": "https://www.city.hiroshima.lg.jp/shisei/kouhou/1004010/1045546/1054222/1054696.html"
-    },
-    {
-      "name": "こども体験教室「お正月飾りを作ろう」",
-      "castle": "川越城",
-      "pref": "埼玉県",
-      "region": "kanto",
-      "type": "体験",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "free": false,
-      "resv": true,
-      "desc": "博物館の体験学習室で10時〜12時。小中学生対象、定員12名・100円。電子申請の抽選で11/23締切。",
-      "source": "川越市立博物館",
-      "url": "https://www.city.kawagoe.saitama.jp/museum/1013715/1014565.html"
     },
     {
       "name": "植物苑特別企画「冬の華・サザンカ」",
@@ -1150,20 +1094,6 @@
       "url": "https://www.e-tmm.info/nenkan2026.htm"
     },
     {
-      "name": "一乗谷朝倉氏遺跡「戦国 馬さんぽ」",
-      "castle": "一乗谷城",
-      "pref": "福井県",
-      "region": "chubu",
-      "type": "体験",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "free": false,
-      "resv": false,
-      "desc": "唐門前から復原町並まで馬が歩く。11/21・22は雨で延期し12/12に開催。10時からエサやり体験（先着20名）。",
-      "source": "福いろ（福井市公式観光サイト）",
-      "url": "https://fuku-iro.jp/event/detail_13988.html"
-    },
-    {
       "name": "茶室で心と体を調えるヨガ ～静寂のひとときと点茶体験～（第2回）",
       "castle": "駿府城",
       "pref": "静岡県",
@@ -1176,34 +1106,6 @@
       "desc": "駿府城公園の茶室でヨガの後に点茶を体験。12/13午前、2,500円、中学生以上20名を抽選（12/5締切）。",
       "source": "駿府城公園",
       "url": "https://sumpu-castlepark.com/info/archives/3537"
-    },
-    {
-      "name": "巽櫓で畳つくり体験『ミニ畳を作ってみよう！』",
-      "castle": "駿府城",
-      "pref": "静岡県",
-      "region": "chubu",
-      "type": "体験",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "free": false,
-      "resv": true,
-      "desc": "巽櫓2階で畳職人に習い、い草のミニ畳を作る。12/12午前、材料費2,500円＋入園料、25名抽選。",
-      "source": "駿府城公園",
-      "url": "https://sumpu-castlepark.com/info/archives/3534"
-    },
-    {
-      "name": "お神酒口作り体験",
-      "castle": "駿府城",
-      "pref": "静岡県",
-      "region": "chubu",
-      "type": "体験",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "free": false,
-      "resv": true,
-      "desc": "紅葉山庭園の茶室で、縁起物のお神酒口を木で作る。12/12午前、3,200円、20名抽選（11/25締切）。",
-      "source": "駿府城公園",
-      "url": "https://sumpu-castlepark.com/info/archives/3541"
     },
     {
       "name": "重要文化財 西南隅櫓 特別公開（本丸外無料化実証実験）",
@@ -1444,20 +1346,6 @@
       "url": "https://www.nakagusuku-jo.jp/xo_event/%e7%ac%ac29%e5%9b%9e%e3%82%8f%e3%81%8b%e3%81%a6%e3%81%a0%e3%82%92%e8%a6%8b%e3%82%8b%e9%9b%86%e3%81%84"
     },
     {
-      "name": "第6回 2026世界遺産ナイトウォーク",
-      "castle": "中城城",
-      "pref": "沖縄県",
-      "region": "kyushu",
-      "type": "体験",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "free": false,
-      "resv": true,
-      "desc": "夜の中城城跡を歩くガイド付きツアー。19:30〜21:00、大人1,500円、定員30名で電話申込制。",
-      "source": "中城村観光協会",
-      "url": "https://www.nakagusuku-jo.jp/xo_event/%e7%ac%ac6%e5%9b%9e-2026%e4%b8%96%e7%95%8c%e9%81%ba%e7%94%a3%e3%83%8a%e3%82%a4%e3%83%88%e3%82%a6%e3%82%a9%e3%83%bc%e3%82%af"
-    },
-    {
       "name": "第7回 2027世界遺産ナイトウォーク",
       "castle": "中城城",
       "pref": "沖縄県",
@@ -1610,20 +1498,6 @@
       "desc": "浄瑠璃姫の物語をテーマにした竹灯りを園内約10か所に設置。毎日17時〜20時に点灯。",
       "source": "岡崎市観光協会",
       "url": "https://okazaki-kanko.jp/feature/iyeyasuko-seitangekkan/top"
-    },
-    {
-      "name": "家康公生誕月間「全国武将サミット2026～葵武将隊のみなさんのおかげです～」",
-      "castle": "岡崎城",
-      "pref": "愛知県",
-      "region": "chubu",
-      "type": "祭り・パレード",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "free": true,
-      "resv": false,
-      "desc": "全国10の武将隊が二の丸能楽堂で演武し、広場には物販やキッチンカーも。10〜17時、観覧無料。",
-      "source": "岡崎市",
-      "url": "https://www.city.okazaki.lg.jp/kanko/event/1009636/1016952.html"
     },
     {
       "name": "家康公生誕祭",
@@ -2732,20 +2606,6 @@
       "url": "https://www.city.uwajima.ehime.jp/site/uwajima-jo/r8-castlelightup.html"
     },
     {
-      "name": "古文書講座 第3回 漢字と仮名",
-      "castle": "高知城",
-      "pref": "高知県",
-      "region": "chugoku-shikoku",
-      "type": "体験",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "free": true,
-      "resv": false,
-      "desc": "江戸時代の文書に使われたくずし字の読み方を初心者向けに解説。10時〜11時30分、無料、当日先着80名。",
-      "source": "高知県立高知城歴史博物館",
-      "url": "https://www.kochi-johaku.jp/program/8942/"
-    },
-    {
       "name": "美術工芸講座 第3回 名物裂って何だろう",
       "castle": "高知城",
       "pref": "高知県",
@@ -2914,20 +2774,6 @@
       "url": "https://okazaki-kanko.jp/okazaki-park/program/5044"
     },
     {
-      "name": "流鏑馬騎射競技デモンストレーション",
-      "castle": "小田原城",
-      "pref": "神奈川県",
-      "region": "kanto",
-      "type": "祭り・パレード",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "free": false,
-      "resv": false,
-      "desc": "小田原城址公園の二の丸広場で、馬上から矢を射る流鏑馬を実演。時間は主催団体の案内で確認を。",
-      "source": "小田原城（小田原市）",
-      "url": "https://odawaracastle.com/global-image/units/upfiles/130061-1-20261204162635_b6b126b2b2c4ae.pdf"
-    },
-    {
       "name": "令和9年小田原市消防出初式",
       "castle": "小田原城",
       "pref": "神奈川県",
@@ -2982,20 +2828,6 @@
       "desc": "約30分の座学の後、完成した首里城正殿の内部などを約45分で見学。各回30名、無料でWeb予約制。",
       "source": "首里城正殿完成記念事業（沖縄県）",
       "url": "https://shurijo-event-2026.jp/"
-    },
-    {
-      "name": "松本城プロジェクションマッピング 拍子木づくりワークショップ",
-      "castle": "松本城",
-      "pref": "長野県",
-      "region": "chubu",
-      "type": "体験",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "free": false,
-      "resv": true,
-      "desc": "点灯式の日の15〜17時、松本城公園で拍子木に色を塗る体験。500円、先着40人で要申込。",
-      "source": "松本市（城下町松本フェスタ組織委員会）",
-      "url": "https://www.city.matsumoto.nagano.jp/soshiki/76/218880.html"
     },
     {
       "name": "新春書初め",
@@ -3094,20 +2926,6 @@
       "desc": "松山城二之丸史跡庭園の多聞櫓に、障がいのある作家の作品の複製を並べる展示。2月末まで。",
       "source": "松山城（二之丸史跡庭園）",
       "url": "https://www.matsuyamajo.jp/event/ninomaru/10-9-1.html"
-    },
-    {
-      "name": "大洲藩鉄砲隊 12月定期公開練習",
-      "castle": "大洲城",
-      "pref": "愛媛県",
-      "region": "chugoku-shikoku",
-      "type": "祭り・パレード",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "free": true,
-      "resv": false,
-      "desc": "12月12日14時から大洲城本丸広場で、大洲藩鉄砲隊が火縄銃の練習を公開。観覧無料、天候で中止あり。",
-      "source": "大洲城公式サイト",
-      "url": "https://ozucastle.jp/news/1930/"
     },
     {
       "name": "博物館に初もうで 令和9年(2027)",
@@ -3304,6 +3122,34 @@
       "desc": "元日に小田原城天守閣を特別に開館し、9時〜17時に入館できる。SAMURAI館と甲冑着付体験はこの日休み。",
       "source": "小田原城 公式サイト",
       "url": "https://odawaracastle.com/news/tower-NewYear-2027.html"
+    },
+    {
+      "name": "島原城年越しイベント",
+      "castle": "島原城",
+      "pref": "長崎県",
+      "region": "kyushu",
+      "type": "祭り・パレード",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "free": true,
+      "resv": false,
+      "desc": "12/31の22時〜元日1時に本丸で開催。入場無料で屋台や除夜の鐘つき、天守の夜間公開（有料）も。",
+      "source": "島原城 公式サイト",
+      "url": "https://shimabarajou.com/topics/general/countdown26-27"
+    },
+    {
+      "name": "島原城刀剣展",
+      "castle": "島原城",
+      "pref": "長崎県",
+      "region": "kyushu",
+      "type": "展示",
+      "start": "2026-12-25",
+      "end": "2027-01-13",
+      "free": false,
+      "resv": false,
+      "desc": "天守2階で県指定文化財「神気」や「神息」など普段は非公開の刀剣を公開。9:00〜17:30、入城料で観覧。",
+      "source": "島原城 公式サイト",
+      "url": "https://shimabarajou.com/topics/general/toukenten"
     }
   ]
 }
