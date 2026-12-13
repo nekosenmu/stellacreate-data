@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "events": [
     {
       "name": "天守4階テーマ展示「新収蔵品展」",
@@ -44,20 +44,6 @@
       "url": "https://www.city.imabari.ehime.jp/museum/imabarijo/event/event.html?p=2005"
     },
     {
-      "name": "明石城「櫓特別公開」（秋季）",
-      "castle": "明石城",
-      "pref": "兵庫県",
-      "region": "kinki",
-      "type": "展示",
-      "start": "2026-09-19",
-      "end": "2026-12-13",
-      "free": false,
-      "resv": false,
-      "desc": "土日祝の10時〜16時、重要文化財の坤櫓の内部を公開。雨天は中止の場合あり。",
-      "source": "明石観光協会",
-      "url": "https://www.yokoso-akashi.jp/facility/2684"
-    },
-    {
       "name": "発掘調査の様子を公開中！（本丸御殿「奥」）",
       "castle": "佐賀城",
       "pref": "佐賀県",
@@ -98,20 +84,6 @@
       "desc": "西の丸庭園の受付から始まる謎解きゲーム。参加2,000円。西の丸庭園の休園日は不可。",
       "source": "大阪城公園",
       "url": "https://nazoxnazo.com/event/osakajo_hideyoshi/"
-    },
-    {
-      "name": "第22回道後公園文化まつり「観月祭」イルミネーション",
-      "castle": "湯築城",
-      "pref": "愛媛県",
-      "region": "chugoku-shikoku",
-      "type": "ライトアップ",
-      "start": "2026-10-17",
-      "end": "2026-12-13",
-      "free": false,
-      "resv": false,
-      "desc": "道後公園いこいの広場付近で、日暮れから色とりどりの和傘が水面に映る光の演出を楽しめる。",
-      "source": "道後公園（湯築城資料館）",
-      "url": "https://dogokouen.jp/10-17%ef%bc%88%e5%9c%9f%ef%bc%89%e3%80%80%e7%ac%ac22%e5%9b%9e%e9%81%93%e5%be%8c%e5%85%ac%e5%9c%92%e6%96%87%e5%8c%96%e3%81%be%e3%81%a4%e3%82%8a%e3%80%8c%e8%a6%b3%e6%9c%88%e7%a5%ad%e3%80%8d/"
     },
     {
       "name": "チームラボ 福岡城跡 光ノ祭 2026-2027",
@@ -254,20 +226,6 @@
       "url": "https://fukuyamajo.jp/event/4356/"
     },
     {
-      "name": "吉野ヶ里 光の響",
-      "castle": "吉野ケ里",
-      "pref": "佐賀県",
-      "region": "kyushu",
-      "type": "ライトアップ",
-      "start": "2026-11-28",
-      "end": "2026-12-13",
-      "free": false,
-      "resv": false,
-      "desc": "11〜12月の土日計6日、南内郭をキャンドルと建物の照明で演出。17時〜21時、熱気球の係留も。",
-      "source": "吉野ヶ里歴史公園",
-      "url": "https://www.yoshinogari.jp/event/R7-hikari-no-hibiki-2.html"
-    },
-    {
       "name": "冬の企画展「阿波の庄屋－板野郡吹田村から－」",
       "castle": "徳島城",
       "pref": "徳島県",
@@ -350,20 +308,6 @@
       "desc": "大規模修理中の天守に期間限定で入城でき、内部の一部を見学できる。",
       "source": "丸岡城 公式サイト",
       "url": "https://maruoka-castle.jp/news/20260731-333/"
-    },
-    {
-      "name": "森のめぐみのリースづくり",
-      "castle": "吉野ケ里",
-      "pref": "佐賀県",
-      "region": "kyushu",
-      "type": "体験",
-      "start": "2026-12-12",
-      "end": "2026-12-13",
-      "free": false,
-      "resv": true,
-      "desc": "クズのつると木の実でリースを作る。古代の森体験館で1日4回、200円と入園料、抽選制。",
-      "source": "吉野ヶ里歴史公園",
-      "url": "https://www.yoshinogari.jp/event/morinomegumi-3.html"
     },
     {
       "name": "松本城プロジェクションマッピング2026-2027",
@@ -954,20 +898,6 @@
       "url": "https://www.kunaicho.go.jp/event/nazotoki/nazotoki.html"
     },
     {
-      "name": "門松飾り・すす払い・しめ縄飾り",
-      "castle": "松本城",
-      "pref": "長野県",
-      "region": "chubu",
-      "type": "祭り・パレード",
-      "start": "2026-12-13",
-      "end": "2026-12-13",
-      "free": true,
-      "resv": false,
-      "desc": "黒門・太鼓門に門松を飾り、天守入口などですす払いとしめ縄飾りを行う。見学無料。",
-      "source": "国宝松本城",
-      "url": "https://www.matsumoto-castle.jp/event"
-    },
-    {
       "name": "特別展「松代城 花の丸ー真田家の御殿ー」（後期）",
       "castle": "松代城",
       "pref": "長野県",
@@ -1038,20 +968,6 @@
       "url": "https://www.kankou-gifu.jp/event/detail_9313.html"
     },
     {
-      "name": "特別展「猪の目が揃う松江藩の甲冑」",
-      "castle": "松江城",
-      "pref": "島根県",
-      "region": "chugoku-shikoku",
-      "type": "展示",
-      "start": "2026-10-16",
-      "end": "2026-12-13",
-      "free": false,
-      "resv": false,
-      "desc": "松江歴史館で松江藩の甲冑を紹介。大人750円、中学生以下無料。12/12にギャラリートーク。",
-      "source": "松江歴史館",
-      "url": "https://matsu-reki.jp/exhibition/r803/"
-    },
-    {
       "name": "館蔵品展「極秘諸国城図―松江藩士が所持した城図集―」",
       "castle": "松江城",
       "pref": "島根県",
@@ -1094,20 +1010,6 @@
       "url": "https://www.e-tmm.info/nenkan2026.htm"
     },
     {
-      "name": "茶室で心と体を調えるヨガ ～静寂のひとときと点茶体験～（第2回）",
-      "castle": "駿府城",
-      "pref": "静岡県",
-      "region": "chubu",
-      "type": "体験",
-      "start": "2026-12-13",
-      "end": "2026-12-13",
-      "free": false,
-      "resv": true,
-      "desc": "駿府城公園の茶室でヨガの後に点茶を体験。12/13午前、2,500円、中学生以上20名を抽選（12/5締切）。",
-      "source": "駿府城公園",
-      "url": "https://sumpu-castlepark.com/info/archives/3537"
-    },
-    {
       "name": "重要文化財 西南隅櫓 特別公開（本丸外無料化実証実験）",
       "castle": "名古屋城",
       "pref": "愛知県",
@@ -1134,20 +1036,6 @@
       "desc": "天守閣内で、築城の名手・藤堂高虎が関わった城を学芸員作成の解説パネルで紹介している。",
       "source": "史跡和歌山城（和歌山市）",
       "url": "https://wakayamajo.jp/official-event/1395/"
-    },
-    {
-      "name": "和歌山サンタ★ラン 2026",
-      "castle": "和歌山城",
-      "pref": "和歌山県",
-      "region": "kinki",
-      "type": "祭り・パレード",
-      "start": "2026-12-13",
-      "end": "2026-12-13",
-      "free": false,
-      "resv": false,
-      "desc": "西の丸広場にステージや飲食ブースが並ぶ。入院中の子どもにクリスマスの贈り物を届けるチャリティ企画。",
-      "source": "史跡和歌山城（和歌山市）",
-      "url": "https://wakayamajo.jp/event/1945/"
     },
     {
       "name": "第48回新春つれもて歩こう走ろう会",
@@ -1780,34 +1668,6 @@
       "url": "https://www.city.hikone.lg.jp/material/files/group/66/kanzohin-guranpuri.pdf"
     },
     {
-      "name": "首里城正殿完成記念 祝賀ステージ",
-      "castle": "首里城",
-      "pref": "沖縄県",
-      "region": "kyushu",
-      "type": "祭り・パレード",
-      "start": "2026-11-28",
-      "end": "2026-12-13",
-      "free": true,
-      "resv": false,
-      "desc": "首里城公園の芝生広場で、11/28・29、12/5・6、12/12・13に舞踊や伝統芸能を上演。観覧無料。",
-      "source": "首里城正殿完成記念事業（沖縄県）",
-      "url": "https://shurijo-event-2026.jp/"
-    },
-    {
-      "name": "首里城ひみつ発見クイズラリー",
-      "castle": "首里城",
-      "pref": "沖縄県",
-      "region": "kyushu",
-      "type": "体験",
-      "start": "2026-12-12",
-      "end": "2026-12-13",
-      "free": true,
-      "resv": false,
-      "desc": "園内5か所を巡るクイズラリー。9時〜（受付16時まで）、各日先着500人、予約不要。一部は有料区域。",
-      "source": "首里城正殿完成記念事業（沖縄県）",
-      "url": "https://shurijo-event-2026.jp/"
-    },
-    {
       "name": "松山城 おもてなしイベント（12月）",
       "castle": "松山城",
       "pref": "愛媛県",
@@ -2354,20 +2214,6 @@
       "url": "https://yamaguchi-tourism.jp/event/detail_18347.html"
     },
     {
-      "name": "築城400年、岩国城の遺構をめぐる 関ケ原から創建、破却までの歴史に思いを馳せる",
-      "castle": "岩国城",
-      "pref": "山口県",
-      "region": "chugoku-shikoku",
-      "type": "体験",
-      "start": "2026-12-13",
-      "end": "2026-12-13",
-      "free": false,
-      "resv": true,
-      "desc": "ボランティアガイドと城山の石垣など遺構を約90分巡る予約制ツアー。ロープウエー代・入城料込み。",
-      "source": "山口県観光連盟",
-      "url": "https://yamaguchi-tourism.jp/access/detail_19838.html"
-    },
-    {
       "name": "こども体験教室「まゆ玉飾りを作ろう」",
       "castle": "川越城",
       "pref": "埼玉県",
@@ -2746,20 +2592,6 @@
       "url": "https://www.kunaicho.go.jp/visit/sanga/sanga01.html"
     },
     {
-      "name": "しまじまの芸能祭～琉球・沖縄の民俗芸能の祭典～",
-      "castle": "首里城",
-      "pref": "沖縄県",
-      "region": "kyushu",
-      "type": "祭り・パレード",
-      "start": "2026-12-12",
-      "end": "2026-12-13",
-      "free": false,
-      "resv": true,
-      "desc": "首里城正殿の完成を記念し、下之御庭で沖縄各地の民俗芸能を披露。両日15時〜18時、観覧は事前申込制。",
-      "source": "首里城正殿完成記念事業",
-      "url": "https://shurijocastle.okinawa/events/9462/"
-    },
-    {
       "name": "岡崎城公園から街をきれいに～岡崎城でプロギング～",
       "castle": "岡崎城",
       "pref": "愛知県",
@@ -2900,20 +2732,6 @@
       "url": "https://hiroshimacastle.jp/3203/"
     },
     {
-      "name": "広島城三の丸「暮らし彩り市」",
-      "castle": "広島城",
-      "pref": "広島県",
-      "region": "chugoku-shikoku",
-      "type": "グルメ・物産",
-      "start": "2026-12-12",
-      "end": "2026-12-13",
-      "free": true,
-      "resv": false,
-      "desc": "三の丸に雑貨・古着・器・飲食の店が並ぶ市。10〜16時、入場無料。13日は無料の相撲体験もある。",
-      "source": "広島城三の丸 公式サイト",
-      "url": "https://sannomaru.hiroshimacastle.jp/930/"
-    },
-    {
       "name": "パラアートえひめ2026まちなかアートギャラリー",
       "castle": "松山城",
       "pref": "愛媛県",
@@ -2982,20 +2800,6 @@
       "desc": "2月27・28日の10〜12時、吉野ヶ里歴史公園で貝紫を使って布を染める体験講座。各日10名の先着申込制。",
       "source": "吉野ヶ里歴史公園",
       "url": "https://www.yoshinogari.jp/event/kusakisome-9.html"
-    },
-    {
-      "name": "古代の森 自然とあそぶ隊 第9回「園内に住む哺乳類」",
-      "castle": "吉野ケ里",
-      "pref": "佐賀県",
-      "region": "kyushu",
-      "type": "体験",
-      "start": "2026-12-13",
-      "end": "2026-12-13",
-      "free": true,
-      "resv": true,
-      "desc": "12月13日10時半から吉野ヶ里歴史公園の古代の森で、園内の哺乳類を学ぶ自然体験。無料（入園料別）、要申込。",
-      "source": "吉野ヶ里歴史公園",
-      "url": "https://www.yoshinogari.jp/event/post-21-16.html"
     },
     {
       "name": "古代の森 自然とあそぶ隊 第10回「園内でみられる鳥たち」",
@@ -3150,6 +2954,20 @@
       "desc": "天守2階で県指定文化財「神気」や「神息」など普段は非公開の刀剣を公開。9:00〜17:30、入城料で観覧。",
       "source": "島原城 公式サイト",
       "url": "https://shimabarajou.com/topics/general/toukenten"
+    },
+    {
+      "name": "令和9年足利鎧行列",
+      "castle": "足利氏館（鑁阿寺）",
+      "pref": "栃木県",
+      "region": "kanto",
+      "type": "祭り・パレード",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "free": false,
+      "resv": false,
+      "desc": "鎧武者が16時半から市街を練り歩き鑁阿寺へ。到着後は本堂前で豆まき、本堂裏で勝どきを上げる。",
+      "source": "足利市",
+      "url": "https://www.city.ashikaga.tochigi.jp/event/000090/p008955.html"
     }
   ]
 }
