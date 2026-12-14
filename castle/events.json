@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "events": [
     {
       "name": "天守4階テーマ展示「新収蔵品展」",
@@ -322,20 +322,6 @@
       "desc": "18時〜22時、天守と石垣に約12分の映像を投影。期間ごとに3つの演目を上映。",
       "source": "松本市公式観光サイト",
       "url": "https://visitmatsumoto.com/event/detail_3003.html"
-    },
-    {
-      "name": "第123回赤穂義士祭",
-      "castle": "赤穂城",
-      "pref": "兵庫県",
-      "region": "kinki",
-      "type": "祭り・パレード",
-      "start": "2026-12-14",
-      "end": "2026-12-14",
-      "free": false,
-      "resv": false,
-      "desc": "赤穂城跡やお城通りで義士行列や物産市を行う。行列は10時〜15時。観覧席は別途申込。",
-      "source": "赤穂市",
-      "url": "https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/gishisai123.html"
     },
     {
       "name": "没後370年記念 洪浩然の書",
@@ -688,20 +674,6 @@
       "url": "https://www.hirosaki-kanko.or.jp/details.html?id=CNT00407281522122770"
     },
     {
-      "name": "企画展「盛岡藩領物産展 －南部ブランドの底力－」",
-      "castle": "盛岡城",
-      "pref": "岩手県",
-      "region": "tohoku",
-      "type": "展示",
-      "start": "2026-10-03",
-      "end": "2026-12-14",
-      "free": false,
-      "resv": false,
-      "desc": "もりおか歴史文化館の開館15周年企画。盛岡藩領の特産品の歴史を2階企画展示室で紹介。",
-      "source": "もりおか歴史文化館",
-      "url": "https://www.morireki.jp/plan/6223/"
-    },
-    {
       "name": "テーマ展「干支コレクション －未－」",
       "castle": "盛岡城",
       "pref": "岩手県",
@@ -895,21 +867,7 @@
       "resv": false,
       "desc": "皇居東御苑の各所でスマホを使って謎を解く周遊企画。参加無料、月・金曜は休園。",
       "source": "宮内庁",
-      "url": "https://www.kunaicho.go.jp/event/nazotoki/nazotoki.html"
-    },
-    {
-      "name": "特別展「松代城 花の丸ー真田家の御殿ー」（後期）",
-      "castle": "松代城",
-      "pref": "長野県",
-      "region": "chubu",
-      "type": "展示",
-      "start": "2026-09-16",
-      "end": "2026-12-14",
-      "free": false,
-      "resv": false,
-      "desc": "真田宝物館で松代城花の丸御殿を紹介する特別展の後期。火曜休館、入館料が必要。",
-      "source": "真田宝物館",
-      "url": "https://www.sanadahoumotsukan.com/event-info.php?n=189"
+      "url": "https://www.kunaicho.go.jp/visit/event/nazotoki/"
     },
     {
       "name": "松代の雅楽",
@@ -2968,6 +2926,62 @@
       "desc": "鎧武者が16時半から市街を練り歩き鑁阿寺へ。到着後は本堂前で豆まき、本堂裏で勝どきを上げる。",
       "source": "足利市",
       "url": "https://www.city.ashikaga.tochigi.jp/event/000090/p008955.html"
+    },
+    {
+      "name": "小諸市動物園クリスマスイベント",
+      "castle": "小諸城",
+      "pref": "長野県",
+      "region": "chubu",
+      "type": "体験",
+      "start": "2026-12-19",
+      "end": "2026-12-25",
+      "free": false,
+      "resv": false,
+      "desc": "懐古園内の小諸市動物園でクイズラリーやスノードーム・鹿角アクセサリー作りを行う。23日は休み。",
+      "source": "こもろ観光局",
+      "url": "https://www.komoro-tour.jp/blog/id_28804/"
+    },
+    {
+      "name": "第474回 講演会「歴博の狩野派ー収蔵資料からひもとく江戸時代の絵師たちの仕事ー」",
+      "castle": "佐倉城",
+      "pref": "千葉県",
+      "region": "kanto",
+      "type": "体験",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "free": false,
+      "resv": false,
+      "desc": "佐倉城跡の国立歴史民俗博物館で、収蔵品から江戸時代の狩野派絵師の仕事を読み解く講演会。",
+      "source": "国立歴史民俗博物館",
+      "url": "https://www.rekihaku.ac.jp/event/2027_kouen_474.html"
+    },
+    {
+      "name": "企画展示「旗本とはなにか―天下泰平を支えた人びと―」",
+      "castle": "佐倉城",
+      "pref": "千葉県",
+      "region": "kanto",
+      "type": "展示",
+      "start": "2027-03-09",
+      "end": "2027-05-09",
+      "free": false,
+      "resv": false,
+      "desc": "佐倉城跡にある歴博の企画展示。江戸幕府を支えた旗本がどんな人々だったかを探る。5月9日まで。",
+      "source": "国立歴史民俗博物館",
+      "url": "https://www.rekihaku.ac.jp/event/2027_exhibitions_kikaku_hatamoto.html"
+    },
+    {
+      "name": "小田原城天守閣 市民無料ウィーク",
+      "castle": "小田原城",
+      "pref": "神奈川県",
+      "region": "kanto",
+      "type": "体験",
+      "start": "2026-12-20",
+      "end": "2026-12-26",
+      "free": true,
+      "resv": false,
+      "desc": "小田原市民は住所確認できる証明書の提示で天守閣と常盤木門SAMURAI館に無料で入れる。NINJA館は対象外。",
+      "source": "小田原城 公式サイト",
+      "url": "https://odawaracastle.com/news/shiminday-2026.html"
     }
   ]
 }
