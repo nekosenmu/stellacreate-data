@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "events": [
     {
       "name": "天守4階テーマ展示「新収蔵品展」",
@@ -2982,6 +2982,90 @@
       "desc": "小田原市民は住所確認できる証明書の提示で天守閣と常盤木門SAMURAI館に無料で入れる。NINJA館は対象外。",
       "source": "小田原城 公式サイト",
       "url": "https://odawaracastle.com/news/shiminday-2026.html"
+    },
+    {
+      "name": "親子で参加大歓迎！左官体験「砂絵制作」と「漆喰塗り」",
+      "castle": "駿府城",
+      "pref": "静岡県",
+      "region": "chubu",
+      "type": "体験",
+      "start": "2027-02-21",
+      "end": "2027-02-21",
+      "free": false,
+      "resv": true,
+      "desc": "巽櫓2階で左官職人に習い砂絵作りと漆喰塗りを体験。10〜12時、3,000円＋入館料、小3以上30名を抽選（2/10締切）。",
+      "source": "駿府城公園",
+      "url": "https://sumpu-castlepark.com/info/archives/3598"
+    },
+    {
+      "name": "茶室で心と体を調えるヨガ（第3回）",
+      "castle": "駿府城",
+      "pref": "静岡県",
+      "region": "chubu",
+      "type": "体験",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "free": false,
+      "resv": true,
+      "desc": "紅葉山庭園の茶室で朝のヨガを90分行い、抹茶の点て方も体験。10時から、2,500円、中学生以上20名（2/5締切）。",
+      "source": "駿府城公園",
+      "url": "https://sumpu-castlepark.com/info/archives/3584"
+    },
+    {
+      "name": "茶室で楽しむ落語会 ～古今亭志ん好～",
+      "castle": "駿府城",
+      "pref": "静岡県",
+      "region": "chubu",
+      "type": "体験",
+      "start": "2027-02-28",
+      "end": "2027-02-28",
+      "free": false,
+      "resv": true,
+      "desc": "紅葉山庭園の茶室で古今亭志ん好の落語を聞く会。10時半と14時半の2回、各50名を抽選、2,500円（2/18締切）。",
+      "source": "駿府城公園",
+      "url": "https://sumpu-castlepark.com/info/archives/3575"
+    },
+    {
+      "name": "駿府城公園歴史カフェ講座「駿府城の歴史」全3回",
+      "castle": "駿府城",
+      "pref": "静岡県",
+      "region": "chubu",
+      "type": "体験",
+      "start": "2027-01-29",
+      "end": "2027-03-19",
+      "free": false,
+      "resv": true,
+      "desc": "1/29・2/26・3/19の金曜14時から、紅葉山庭園の茶室で学芸員が駿府城の歩みを解説。3回4,500円、32名を抽選（1/15締切）。",
+      "source": "駿府城公園",
+      "url": "https://sumpu-castlepark.com/info/archives/3556"
+    },
+    {
+      "name": "遺構展示室スペシャルツアー",
+      "castle": "一乗谷城",
+      "pref": "福井県",
+      "region": "chubu",
+      "type": "体験",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "free": true,
+      "resv": true,
+      "desc": "博物館地下の石敷遺構を職員の解説付きで間近に見るツアー。10時半と14時の2回、各10名、無料で要予約。",
+      "source": "福井県立一乗谷朝倉氏遺跡博物館",
+      "url": "https://asakura-museum.pref.fukui.lg.jp/event/archives/136"
+    },
+    {
+      "name": "遺構展示室スペシャルツアー（1月）",
+      "castle": "一乗谷城",
+      "pref": "福井県",
+      "region": "chubu",
+      "type": "体験",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "free": true,
+      "resv": true,
+      "desc": "ふだん入れない地下の遺構展示室を職員の案内で見学。10時半と14時の2回、各10名先着、無料、ネット予約制。",
+      "source": "福井県立一乗谷朝倉氏遺跡博物館",
+      "url": "https://asakura-museum.pref.fukui.lg.jp/event/archives/136"
     }
   ]
 }
