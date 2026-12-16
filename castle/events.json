@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "events": [
     {
       "name": "天守4階テーマ展示「新収蔵品展」",
@@ -1696,20 +1696,6 @@
       "url": "https://castle.kumamoto-guide.jp/illumination/"
     },
     {
-      "name": "小田原城天守閣カラーライトアップ（北朝鮮人権侵害問題啓発週間）",
-      "castle": "小田原城",
-      "pref": "神奈川県",
-      "region": "kanto",
-      "type": "ライトアップ",
-      "start": "2026-12-16",
-      "end": "2026-12-16",
-      "free": true,
-      "resv": false,
-      "desc": "啓発週間に合わせ、天守閣を青色に照らす。19時30分〜20時30分、外から自由に見られる。",
-      "source": "小田原城 公式サイト",
-      "url": "https://odawaracastle.com/news/color-raitoappu1112.html"
-    },
-    {
       "name": "市民歴史文化講座「そこどこや」宇和島城天守すす払い・正月飾り付け",
       "castle": "宇和島城",
       "pref": "愛媛県",
@@ -3066,6 +3052,20 @@
       "desc": "ふだん入れない地下の遺構展示室を職員の案内で見学。10時半と14時の2回、各10名先着、無料、ネット予約制。",
       "source": "福井県立一乗谷朝倉氏遺跡博物館",
       "url": "https://asakura-museum.pref.fukui.lg.jp/event/archives/136"
+    },
+    {
+      "name": "あつまれお城キッズ！探訪「安土城の謎を探る～信長からの挑戦状」",
+      "castle": "安土城",
+      "pref": "滋賀県",
+      "region": "kinki",
+      "type": "体験",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "free": true,
+      "resv": true,
+      "desc": "小学5・6年生と保護者で安土城跡を歩き、発掘成果から城の姿を探る。11:45〜16時、定員30人、1/28締切。",
+      "source": "滋賀県「幻の安土城」復元プロジェクト",
+      "url": "https://www.pref.shiga.lg.jp/sd00/press-release/aduchi/35126.html"
     }
   ]
 }
