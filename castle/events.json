@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "events": [
     {
       "name": "天守4階テーマ展示「新収蔵品展」",
@@ -375,9 +375,9 @@
       "end": "2027-01-01",
       "free": true,
       "resv": false,
-      "desc": "元日早朝に天守閣を無料開放。先着でかわらけを配布し、晴れれば天守から初日の出を望める。",
-      "source": "和歌山市 令和8年度イベントスケジュール",
-      "url": "https://www.city.wakayama.wakayama.jp/kankou/1010182/1049808.html"
+      "desc": "元日6〜9時に天守閣を無料開放し初日の出を望める。先着1000名にかわらけを配布、未年の記念スタンプも。",
+      "source": "史跡和歌山城",
+      "url": "https://wakayamajo.jp/official-event/2076/"
     },
     {
       "name": "福を呼ぶ 城博のお正月",
@@ -2825,9 +2825,9 @@
       "end": "2027-01-03",
       "free": false,
       "resv": false,
-      "desc": "岡山城の正月行事。元日は獅子舞や太鼓、剣道の初稽古を披露し、三が日は書き初めやこま回しを体験できる。",
-      "source": "岡山観光WEB（岡山県観光連盟）",
-      "url": "https://www.okayama-kanko.jp/event/12795"
+      "desc": "1/1〜3の9〜16時、天守前広場で開催。元日は太鼓や獅子舞、三が日は書き初めや正月遊び、武将隊のあいさつも。",
+      "source": "岡山城",
+      "url": "https://okayama-castle.jp/6117/"
     },
     {
       "name": "ちょろけんと大神楽",
@@ -3066,6 +3066,48 @@
       "desc": "小学5・6年生と保護者で安土城跡を歩き、発掘成果から城の姿を探る。11:45〜16時、定員30人、1/28締切。",
       "source": "滋賀県「幻の安土城」復元プロジェクト",
       "url": "https://www.pref.shiga.lg.jp/sd00/press-release/aduchi/35126.html"
+    },
+    {
+      "name": "出張版どんぶらこin和歌山",
+      "castle": "和歌山城",
+      "pref": "和歌山県",
+      "region": "kinki",
+      "type": "グルメ・物産",
+      "start": "2026-12-26",
+      "end": "2026-12-27",
+      "free": false,
+      "resv": false,
+      "desc": "砂の丸広場で古着のフリーマーケットを開催。県内外の古着店が出店する和歌山初開催の催し。10〜16時予定。",
+      "source": "史跡和歌山城",
+      "url": "https://wakayamajo.jp/event/2143/"
+    },
+    {
+      "name": "大手まんぢゅう配布",
+      "castle": "岡山城",
+      "pref": "岡山県",
+      "region": "chugoku-shikoku",
+      "type": "グルメ・物産",
+      "start": "2026-12-24",
+      "end": "2027-01-10",
+      "free": true,
+      "resv": false,
+      "desc": "12/24〜28と1/2・3・10に、入城者先着200名へ特製パッケージの大手まんぢゅうを受付で無料配布。9時から。",
+      "source": "岡山城",
+      "url": "https://okayama-castle.jp/6058/"
+    },
+    {
+      "name": "2027年 岩国城ロープウエー・初日の出運転＆書初めパフォーマンス",
+      "castle": "岩国城",
+      "pref": "山口県",
+      "region": "chugoku-shikoku",
+      "type": "体験",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "free": false,
+      "resv": false,
+      "desc": "元日はロープウエーが6時30分から運転し、岩国城も6時45分に開館。山頂で初日の出を望め、書初めの披露も。",
+      "source": "岩国市観光振興課",
+      "url": "https://kankou.iwakuni-city.net/%E4%BB%A4%E5%92%8C%EF%BC%992026%E5%B9%B4%E3%80%80%E5%B2%A9%E5%9B%BD%E5%9F%8E%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%83%BC%E3%83%BB%E5%88%9D%E6%97%A5%E3%81%AE%E5%87%BA%E9%81%8B%E8%BB%A2.html"
     }
   ]
 }
