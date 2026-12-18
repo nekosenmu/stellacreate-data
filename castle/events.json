@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "events": [
     {
       "name": "天守4階テーマ展示「新収蔵品展」",
@@ -1934,20 +1934,6 @@
       "url": "https://hikonecastle.com/news.html"
     },
     {
-      "name": "鏡餅つき＆振る舞いきな粉もち",
-      "castle": "彦根城",
-      "pref": "滋賀県",
-      "region": "kinki",
-      "type": "体験",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "free": false,
-      "resv": false,
-      "desc": "玄宮園で正月の鏡餅をつき、きな粉もちを振る舞う年末行事。9時から、ひこにゃん登場予定。",
-      "source": "国宝彦根城 公式サイト",
-      "url": "https://hikonecastle.com/news.html"
-    },
-    {
       "name": "名古屋城冬まつり（2027年新春）",
       "castle": "名古屋城",
       "pref": "愛知県",
@@ -3108,6 +3094,62 @@
       "desc": "元日はロープウエーが6時30分から運転し、岩国城も6時45分に開館。山頂で初日の出を望め、書初めの披露も。",
       "source": "岩国市観光振興課",
       "url": "https://kankou.iwakuni-city.net/%E4%BB%A4%E5%92%8C%EF%BC%992026%E5%B9%B4%E3%80%80%E5%B2%A9%E5%9B%BD%E5%9F%8E%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%83%BC%E3%83%BB%E5%88%9D%E6%97%A5%E3%81%AE%E5%87%BA%E9%81%8B%E8%BB%A2.html"
+    },
+    {
+      "name": "よさこい高知 宵の舞～冬の陣～",
+      "castle": "高知城",
+      "pref": "高知県",
+      "region": "chugoku-shikoku",
+      "type": "祭り・パレード",
+      "start": "2027-01-09",
+      "end": "2027-01-31",
+      "free": true,
+      "resv": false,
+      "desc": "高知城近くのひろめ市場南側と大橋通り（土日祝のみ）で夕方によさこいを披露。観覧は無料。",
+      "source": "高知公園・高知城",
+      "url": "https://kochipark.jp/kochijyo/event/%e3%82%88%e3%81%95%e3%81%93%e3%81%84%e9%ab%98%e7%9f%a5-%e5%ae%b5%e3%81%ae%e8%88%9e%ef%bd%9e%e5%86%ac%e3%81%ae%e9%99%a3%ef%bd%9e/"
+    },
+    {
+      "name": "お正月イベント",
+      "castle": "吉野ケ里",
+      "pref": "佐賀県",
+      "region": "kyushu",
+      "type": "祭り・パレード",
+      "start": "2027-01-01",
+      "end": "2027-01-02",
+      "free": true,
+      "resv": false,
+      "desc": "元日は東口で和太鼓演奏と甘酒の振る舞い、2日は西口で赤米入りおかず味噌を先着で配布。",
+      "source": "吉野ヶ里歴史公園",
+      "url": "https://www.yoshinogari.jp/event/oshogatsu-event-3.html"
+    },
+    {
+      "name": "【事前先着申込制】アンギン編みで布づくり",
+      "castle": "吉野ケ里",
+      "pref": "佐賀県",
+      "region": "kyushu",
+      "type": "体験",
+      "start": "2027-01-30",
+      "end": "2027-02-11",
+      "free": false,
+      "resv": true,
+      "desc": "1/30・31・2/11に古代の森体験館で古代の編み方で布を作る。各回10人、500円と入園料。",
+      "source": "吉野ヶ里歴史公園",
+      "url": "https://www.yoshinogari.jp/event/angin-nuno-2.html"
+    },
+    {
+      "name": "どんぐりカレンダーづくり",
+      "castle": "吉野ケ里",
+      "pref": "佐賀県",
+      "region": "kyushu",
+      "type": "体験",
+      "start": "2027-01-23",
+      "end": "2027-01-24",
+      "free": false,
+      "resv": true,
+      "desc": "園内のどんぐりや枝でカレンダーを作る。西口近くで1日2回、各10人、1,500円と入園料。",
+      "source": "吉野ヶ里歴史公園",
+      "url": "https://www.yoshinogari.jp/event/petbottle-rocket-5.html"
     }
   ]
 }
