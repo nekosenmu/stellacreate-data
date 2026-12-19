@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "events": [
     {
       "name": "天守4階テーマ展示「新収蔵品展」",
@@ -350,20 +350,6 @@
       "desc": "稲わらでしめ飾りを作る。古代の森体験館で1日4回、200円と入園料、抽選制（11月27日締切）。",
       "source": "吉野ヶ里歴史公園",
       "url": "https://www.yoshinogari.jp/event/wreath-dukuri-2026.html"
-    },
-    {
-      "name": "みどりのまちマルシェ クリスマスマルシェ",
-      "castle": "福岡城",
-      "pref": "福岡県",
-      "region": "kyushu",
-      "type": "グルメ・物産",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "free": true,
-      "resv": false,
-      "desc": "舞鶴公園三ノ丸広場で10時〜14時頃。野菜などの販売や親子向けワークショップ。無料・申込不要。",
-      "source": "舞鶴公園（福岡市緑のまちづくり協会）",
-      "url": "https://www.midorimachi.jp/maiduru/events/detail/1153"
     },
     {
       "name": "和歌山城の新春初登閣",
@@ -940,20 +926,6 @@
       "url": "https://www.city.matsue.lg.jp/material/files/group/35/08kaisaigaiyo__gokuhisyokokushirozu.pdf"
     },
     {
-      "name": "郷土学習講座 第3講「高岡城を中心とした前田氏城郭について」",
-      "castle": "高岡城",
-      "pref": "富山県",
-      "region": "chubu",
-      "type": "体験",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "free": false,
-      "resv": true,
-      "desc": "古城公園内の市立博物館で、高岡城と前田家の城を比べる講座。14時から、500円、先着60名（11/28受付開始）。",
-      "source": "高岡市立博物館",
-      "url": "https://www.e-tmm.info/nenkan2026.htm"
-    },
-    {
       "name": "館蔵品展「昔の道具とくらし」",
       "castle": "高岡城",
       "pref": "富山県",
@@ -1176,20 +1148,6 @@
       "desc": "漫画『黄泉のツガイ』とのコラボ企画。高取城の登城道に置かれたクイズを解きつつ本丸を目指す。年末年始休止。",
       "source": "高取町",
       "url": "https://www.town.takatori.nara.jp/contents_detail.php?frmId=2699"
-    },
-    {
-      "name": "第29回わかてだを見る集い",
-      "castle": "中城城",
-      "pref": "沖縄県",
-      "region": "kyushu",
-      "type": "祭り・パレード",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "free": true,
-      "resv": false,
-      "desc": "冬至の日の出を三の郭前広場で迎える集い。6:30開始、8:30までは入場無料。雨天中止。",
-      "source": "中城城跡共同管理協議会",
-      "url": "https://www.nakagusuku-jo.jp/xo_event/%e7%ac%ac29%e5%9b%9e%e3%82%8f%e3%81%8b%e3%81%a6%e3%81%a0%e3%82%92%e8%a6%8b%e3%82%8b%e9%9b%86%e3%81%84"
     },
     {
       "name": "第7回 2027世界遺産ナイトウォーク",
@@ -1526,20 +1484,6 @@
       "desc": "ロープウェイ駅舎2階の会議室で郷土の歴史を学ぶ講座。13時30分〜14時30分、予約不要で出入り自由。",
       "source": "松山城 公式サイト",
       "url": "https://www.matsuyamajo.jp/event/12-2.html"
-    },
-    {
-      "name": "コレクションギャラリー展示「館蔵・寄託の秀吉文書たち／秀吉ゆかりの古城」",
-      "castle": "姫路城",
-      "pref": "兵庫県",
-      "region": "kinki",
-      "type": "展示",
-      "start": "2026-10-21",
-      "end": "2026-12-19",
-      "free": true,
-      "resv": false,
-      "desc": "県立歴史博物館1階の無料ゾーンで、秀吉の文書や秀吉ゆかりの古城を紹介。月曜休館。",
-      "source": "兵庫県立歴史博物館",
-      "url": "https://rekihaku.pref.hyogo.lg.jp/exhibition/21705/"
     },
     {
       "name": "【日本城郭研究センター】パネル展「修理図面で読み解く昭和の大修理」",
@@ -2158,20 +2102,6 @@
       "url": "https://www.city.kawagoe.saitama.jp/museum/1013715/1015734.html"
     },
     {
-      "name": "くらしの植物苑観察会「サザンカの品種の発展とその功労者」",
-      "castle": "佐倉城",
-      "pref": "千葉県",
-      "region": "kanto",
-      "type": "体験",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "free": false,
-      "resv": false,
-      "desc": "歴博くらしの植物苑で、サザンカの品種の移り変わりを専門家と観察する。13時30分〜15時30分、入苑料が必要。",
-      "source": "国立歴史民俗博物館",
-      "url": "https://www.rekihaku.ac.jp/event/2026_plant_kikaku_sazanka.html"
-    },
-    {
       "name": "小山敬三美術館「小山敬三の富士」展",
       "castle": "小諸城",
       "pref": "長野県",
@@ -2380,20 +2310,6 @@
       "desc": "自殺対策強化月間にあわせ、宇和島城天守を緑色で照らす。日没から22時まで、日程は前後する場合あり。",
       "source": "宇和島市",
       "url": "https://www.city.uwajima.ehime.jp/site/uwajima-jo/r8-castlelightup.html"
-    },
-    {
-      "name": "美術工芸講座 第3回 名物裂って何だろう",
-      "castle": "高知城",
-      "pref": "高知県",
-      "region": "chugoku-shikoku",
-      "type": "体験",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "free": true,
-      "resv": false,
-      "desc": "高知城歴史博物館の学芸員が名物裂について話す講座。10時〜11時30分、無料、申込不要で先着80名。",
-      "source": "高知県立高知城歴史博物館",
-      "url": "https://www.kochi-johaku.jp/program/8937/"
     },
     {
       "name": "地域文化講座 第3回「高知の山々たんね歩記 ～ゆっくり歩けば見えてくる～」",
@@ -2620,20 +2536,6 @@
       "url": "https://www.rekihaku.ac.jp/event/2027_kouen_473.html"
     },
     {
-      "name": "クリスマス間近の夜に和歌山城の歴史を学ぼう",
-      "castle": "和歌山城",
-      "pref": "和歌山県",
-      "region": "kinki",
-      "type": "体験",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "free": false,
-      "resv": true,
-      "desc": "夜の天守で学芸員が展示や築城の歴史を親子向けに解説。18時半〜、1組500円＋入場料、12/16まで申込・抽選。",
-      "source": "和歌山城 公式サイト",
-      "url": "https://wakayamajo.jp/official-event/2117/"
-    },
-    {
       "name": "家族でお城歩き―松江城入門―",
       "castle": "松江城",
       "pref": "島根県",
@@ -2830,7 +2732,7 @@
       "url": "https://www.city.osaka.lg.jp/keizaisenryaku/page/0000694057.html"
     },
     {
-      "name": "新春の宴",
+      "name": "2027新春の宴",
       "castle": "首里城",
       "pref": "沖縄県",
       "region": "kyushu",
@@ -2839,9 +2741,9 @@
       "end": "2027-01-03",
       "free": false,
       "resv": false,
-      "desc": "首里城公園で元日から3日間行われる恒例の新春行事。内容の詳細は12月中旬に公式サイトで発表予定。",
+      "desc": "1/1〜3に首里城公園で朝拝御規式や国王・王妃出御、御座楽、琉球芸能、書初め体験など。一部有料区域。",
       "source": "首里城公園（沖縄美ら島財団）",
-      "url": "https://oki-park.jp/shurijo/event/"
+      "url": "https://oki-park.jp/shurijo/events/detail/11583"
     },
     {
       "name": "小田原城天守閣 元旦特別開館",
@@ -3150,6 +3052,20 @@
       "desc": "園内のどんぐりや枝でカレンダーを作る。西口近くで1日2回、各10人、1,500円と入園料。",
       "source": "吉野ヶ里歴史公園",
       "url": "https://www.yoshinogari.jp/event/petbottle-rocket-5.html"
+    },
+    {
+      "name": "熊本城 迎春行事",
+      "castle": "熊本城",
+      "pref": "熊本県",
+      "region": "kyushu",
+      "type": "祭り・パレード",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "free": true,
+      "resv": false,
+      "desc": "元日に天守閣前広場で獅子舞や太鼓、おもてなし武将隊の演舞など。この日は入園無料、9時に北口で開門。",
+      "source": "熊本城公式サイト",
+      "url": "https://castle.kumamoto-guide.jp/news/detail/1504"
     }
   ]
 }
