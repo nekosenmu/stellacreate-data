@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "events": [
     {
       "name": "天守4階テーマ展示「新収蔵品展」",
@@ -338,20 +338,6 @@
       "url": "https://saga-museum.jp/nagoya/docs/nagoyacastle_schedule2026.pdf"
     },
     {
-      "name": "お正月飾りづくり",
-      "castle": "吉野ケ里",
-      "pref": "佐賀県",
-      "region": "kyushu",
-      "type": "体験",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "free": false,
-      "resv": true,
-      "desc": "稲わらでしめ飾りを作る。古代の森体験館で1日4回、200円と入園料、抽選制（11月27日締切）。",
-      "source": "吉野ヶ里歴史公園",
-      "url": "https://www.yoshinogari.jp/event/wreath-dukuri-2026.html"
-    },
-    {
       "name": "和歌山城の新春初登閣",
       "castle": "和歌山城",
       "pref": "和歌山県",
@@ -632,20 +618,6 @@
       "url": "https://www.matsumoto-castle.jp/event/winter"
     },
     {
-      "name": "秋季企画展「埼玉の古代窯業」",
-      "castle": "鉢形城",
-      "pref": "埼玉県",
-      "region": "kanto",
-      "type": "展示",
-      "start": "2026-11-07",
-      "end": "2026-12-20",
-      "free": false,
-      "resv": false,
-      "desc": "鉢形城歴史館で埼玉の古代の焼き物づくりを紹介。一般200円、学生100円、中学生以下無料。",
-      "source": "寄居町 鉢形城歴史館",
-      "url": "https://www.town.yorii.saitama.jp/site/rekishikan/r8aki-kikaku.html"
-    },
-    {
       "name": "弘前城雪燈籠まつり",
       "castle": "弘前城",
       "pref": "青森県",
@@ -742,20 +714,6 @@
       "desc": "仙台市博物館のプレイミュージアムで小さな凧を作る工作。常設展観覧券が必要、予約不要。",
       "source": "仙台市",
       "url": "https://www.city.sendai.jp/museum/shisetsuannai/huyuhaku2026.html"
-    },
-    {
-      "name": "プライム企画展「極東の狩人－阿部祥人が追い求めた氷河期の開拓者たち－」",
-      "castle": "山形城",
-      "pref": "山形県",
-      "region": "tohoku",
-      "type": "展示",
-      "start": "2026-10-03",
-      "end": "2026-12-20",
-      "free": false,
-      "resv": false,
-      "desc": "霞城公園内の山形県立博物館で氷河期の人々の暮らしを紹介。大人300円、月曜休館。",
-      "source": "山形県立博物館",
-      "url": "https://www.yamagata-museum.jp/exhibition/4712"
     },
     {
       "name": "第131回記念水戸の梅まつり",
@@ -1052,20 +1010,6 @@
       "url": "https://www.pref.yamanashi.jp/maizou-bnk/event/r8/koufujyouwalking2026.html"
     },
     {
-      "name": "Wonderful Christmas と ランタンナイト SHIZUOKA 2026",
-      "castle": "駿府城",
-      "pref": "静岡県",
-      "region": "chubu",
-      "type": "祭り・パレード",
-      "start": "2026-12-18",
-      "end": "2026-12-20",
-      "free": false,
-      "resv": false,
-      "desc": "紅葉山庭園前広場のクリスマスマーケット。入場500円（前売450円）、20時半から参加者がランタンを灯す。",
-      "source": "Wonderful Christmas と ランタンナイト SHIZUOKA 公式サイト",
-      "url": "https://xmas-shizuoka.jp/"
-    },
-    {
       "name": "令和9年 佐賀城本丸のお正月",
       "castle": "佐賀城",
       "pref": "佐賀県",
@@ -1220,20 +1164,6 @@
       "url": "https://city.hirosaki.aomori.jp/hakubutsukan/R8nenkanannai.pdf"
     },
     {
-      "name": "令和8年熊本地震 心の復興事業「熊本城 ～復興の歩みと共に～」",
-      "castle": "熊本城",
-      "pref": "熊本県",
-      "region": "kyushu",
-      "type": "体験",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "free": true,
-      "resv": false,
-      "desc": "12/19・20の9〜17時に熊本城を無料開放。VR体験や木札の焼き印、ぐり石へのメッセージ書きを当日先着で。",
-      "source": "熊本市公式サイト",
-      "url": "https://www.city.kumamoto.jp/kiji00373712/index.html"
-    },
-    {
       "name": "ミニ展示「伊賀衆から伊賀者へ-集団から個人への移り変わり-」（前期）",
       "castle": "伊賀上野城",
       "pref": "三重県",
@@ -1246,20 +1176,6 @@
       "desc": "城跡の上野公園にある伊賀流忍者博物館で、伊賀衆が藤堂藩の伊賀者となる過程を紹介。前期は大坂の陣の旗も。",
       "source": "観光三重（三重県観光連盟）",
       "url": "https://www.kankomie.or.jp/event/43986"
-    },
-    {
-      "name": "小田原城天守閣カラーライトアップ（小田原市制記念日）",
-      "castle": "小田原城",
-      "pref": "神奈川県",
-      "region": "kanto",
-      "type": "ライトアップ",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "free": true,
-      "resv": false,
-      "desc": "市制記念日に合わせ、天守閣を青色に照らす特別点灯。19時30分頃から約1時間、外から見られる。",
-      "source": "小田原城",
-      "url": "https://odawaracastle.com/news/color-raitoappu1112.html"
     },
     {
       "name": "第34回「むかしの勉強・むかしの遊び」展",
@@ -1358,20 +1274,6 @@
       "desc": "姫路城の周辺を走る市民マラソン。1〜5kmの部門があり9時スタート。参加費1,500円〜、1/8締切。",
       "source": "姫路市",
       "url": "https://www.city.himeji.lg.jp/kanko/0000034419.html"
-    },
-    {
-      "name": "常設展 お宝コーナー③「利長・右近の師　千利休書状」",
-      "castle": "高岡城",
-      "pref": "富山県",
-      "region": "chubu",
-      "type": "展示",
-      "start": "2026-10-17",
-      "end": "2026-12-20",
-      "free": true,
-      "resv": false,
-      "desc": "古城公園内の市立博物館の常設展で、千利休が榊原康政に宛てた書状を紹介。入館無料、月曜休館。",
-      "source": "高岡市立博物館",
-      "url": "https://www.e-tmm.info/nenkan2026.htm"
     },
     {
       "name": "館蔵品展「昔の道具とくらし」展示説明会",
@@ -1752,20 +1654,6 @@
       "url": "https://www.city.tokushima.tokushima.jp/johaku/event_calendar/index.html"
     },
     {
-      "name": "吉野ヶ里ウィンターバルーンフェスタ",
-      "castle": "吉野ケ里",
-      "pref": "佐賀県",
-      "region": "kyushu",
-      "type": "祭り・パレード",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "free": true,
-      "resv": false,
-      "desc": "早朝7時〜9時に園内で熱気球の競技を行い、無料で観覧できる。雨や強風時は中止。",
-      "source": "吉野ヶ里歴史公園",
-      "url": "https://www.yoshinogari.jp/event/winter-baloon-festa-4.html"
-    },
-    {
       "name": "【事前先着申込制】まゆ玉を使った干支飾りづくり",
       "castle": "吉野ケ里",
       "pref": "佐賀県",
@@ -1960,20 +1848,6 @@
       "desc": "黎明館の収蔵資料から中世の島津家の歩みをたどる講座。定員60名（多数時抽選）、1/29〜2/12に申込。",
       "source": "鹿児島県歴史・美術センター黎明館",
       "url": "https://www.pref.kagoshima.jp/reimeikan/gakugeikouza.html"
-    },
-    {
-      "name": "旧小峰城太鼓櫓 内部公開",
-      "castle": "白河小峰城",
-      "pref": "福島県",
-      "region": "tohoku",
-      "type": "展示",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "free": false,
-      "resv": false,
-      "desc": "城跡に移築された太鼓櫓の内部を公開日限定で一般公開。10時〜16時、混雑時は入場制限の場合あり。",
-      "source": "白河市",
-      "url": "https://www.city.shirakawa.fukushima.jp/page/page007628.html"
     },
     {
       "name": "旧小峰城太鼓櫓 内部公開",
@@ -2228,20 +2102,6 @@
       "url": "https://matsu-reki.jp/event/4834/"
     },
     {
-      "name": "広島城アカデミック講座・生涯学習支援講座「豊臣政権と広島」",
-      "castle": "広島城",
-      "pref": "広島県",
-      "region": "chugoku-shikoku",
-      "type": "体験",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "free": true,
-      "resv": true,
-      "desc": "研究者3人が秀吉の時代の広島と城を語る講演会。会場は市まちづくり市民交流プラザ。申込受付は終了。",
-      "source": "広島城 公式サイト",
-      "url": "https://hiroshimacastle.jp/3039/"
-    },
-    {
       "name": "新春踊り初め",
       "castle": "徳島城",
       "pref": "徳島県",
@@ -2382,20 +2242,6 @@
       "url": "https://www.yoshinogari.jp/event/keitoraichi202508-7.html"
     },
     {
-      "name": "なごや歴史講座「嬉野吉田山の近代窯業 -ある陶器商家の記録から-」",
-      "castle": "名護屋城",
-      "pref": "佐賀県",
-      "region": "kyushu",
-      "type": "体験",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "free": true,
-      "resv": false,
-      "desc": "名護屋城博物館1階ホールで館長が嬉野の近代窯業を解説。13時30分〜15時、無料・予約不要。",
-      "source": "佐賀県立名護屋城博物館",
-      "url": "https://saga-museum.jp/nagoya/event/004676.html"
-    },
-    {
       "name": "なごや歴史講座「古文書にみる名護屋城と大名陣」",
       "castle": "名護屋城",
       "pref": "佐賀県",
@@ -2478,20 +2324,6 @@
       "desc": "障害者権利条約批准の日にちなみ、19時30分〜20時30分に天守閣を黄・青・赤の3色で照らす。",
       "source": "小田原城（小田原市）",
       "url": "https://odawaracastle.com/news/color-raitoappu1201.html"
-    },
-    {
-      "name": "世界遺産ツアー（グスク座学＆ツアー）",
-      "castle": "中城城",
-      "pref": "沖縄県",
-      "region": "kyushu",
-      "type": "体験",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "free": true,
-      "resv": true,
-      "desc": "約30分の座学の後、中城城跡を約45分かけて巡る。午前・午後の各回30名、参加無料でWeb予約制。",
-      "source": "首里城正殿完成記念事業（沖縄県）",
-      "url": "https://shurijo-event-2026.jp/"
     },
     {
       "name": "世界遺産ツアー（グスク座学＆ツアー）",
@@ -2912,20 +2744,6 @@
       "desc": "1/29・2/26・3/19の金曜14時から、紅葉山庭園の茶室で学芸員が駿府城の歩みを解説。3回4,500円、32名を抽選（1/15締切）。",
       "source": "駿府城公園",
       "url": "https://sumpu-castlepark.com/info/archives/3556"
-    },
-    {
-      "name": "遺構展示室スペシャルツアー",
-      "castle": "一乗谷城",
-      "pref": "福井県",
-      "region": "chubu",
-      "type": "体験",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "free": true,
-      "resv": true,
-      "desc": "博物館地下の石敷遺構を職員の解説付きで間近に見るツアー。10時半と14時の2回、各10名、無料で要予約。",
-      "source": "福井県立一乗谷朝倉氏遺跡博物館",
-      "url": "https://asakura-museum.pref.fukui.lg.jp/event/archives/136"
     },
     {
       "name": "遺構展示室スペシャルツアー（1月）",
