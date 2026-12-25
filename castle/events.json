@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "events": [
     {
       "name": "天守4階テーマ展示「新収蔵品展」",
@@ -1332,20 +1332,6 @@
       "url": "https://wakayamajo.jp/info/2012/"
     },
     {
-      "name": "お城でクリスマス in 広島城三の丸",
-      "castle": "広島城",
-      "pref": "広島県",
-      "region": "chugoku-shikoku",
-      "type": "グルメ・物産",
-      "start": "2026-12-04",
-      "end": "2026-12-25",
-      "free": true,
-      "resv": false,
-      "desc": "三の丸にクリスマスの屋台とツリー。12/4〜6・12〜13・19〜20・24・25に開催。飲食は有料。",
-      "source": "広島城三の丸 公式サイト",
-      "url": "https://sannomaru.hiroshimacastle.jp/911/"
-    },
-    {
       "name": "彦根城博物館の歩み―展覧会を彩ったポスター総覧―",
       "castle": "彦根城",
       "pref": "滋賀県",
@@ -1470,20 +1456,6 @@
       "desc": "投票で上位に選ばれた館蔵品を彦根城博物館で展示。観覧には博物館の観覧料が必要。",
       "source": "彦根市",
       "url": "https://www.city.hikone.lg.jp/material/files/group/66/kanzohin-guranpuri.pdf"
-    },
-    {
-      "name": "松山城 おもてなしイベント（12月）",
-      "castle": "松山城",
-      "pref": "愛媛県",
-      "region": "chugoku-shikoku",
-      "type": "体験",
-      "start": "2026-12-05",
-      "end": "2026-12-25",
-      "free": false,
-      "resv": false,
-      "desc": "12/5・19はくノ一や着物姿、12/11・25は甲冑姿のキャストが登場し記念撮影ができる。予約不要。",
-      "source": "松山城",
-      "url": "https://www.matsuyamajo.jp/event/12-2.html"
     },
     {
       "name": "「新しいツキノワグマを迎えよう！」名前の投票と絵・イラストの展示",
@@ -1792,20 +1764,6 @@
       "desc": "家康館の収蔵品から家康と豊臣氏に関わる史料や武者絵、武具を紹介。大人400円、年末休館あり。",
       "source": "岡崎市観光協会",
       "url": "https://okazaki-kanko.jp/okazaki-park/program/5309"
-    },
-    {
-      "name": "首里城鬼瓦タペストリー制作体験ワークショップ",
-      "castle": "首里城",
-      "pref": "沖縄県",
-      "region": "kyushu",
-      "type": "体験",
-      "start": "2026-11-30",
-      "end": "2026-12-25",
-      "free": false,
-      "resv": false,
-      "desc": "首里城の鬼瓦を題材にしたタペストリーづくりを首里城公園で体験できる期間限定のワークショップ。",
-      "source": "沖縄美ら島財団（首里城公園）",
-      "url": "https://oki-park.jp/shurijo/events/detail/11555"
     },
     {
       "name": "黎明館学芸講座 第7回「鹿児島城と災害（自然災害と戦災）～西南戦争関連遺跡の紹介を含めて～」",
@@ -2634,20 +2592,6 @@
       "url": "https://www.city.ashikaga.tochigi.jp/event/000090/p008955.html"
     },
     {
-      "name": "小諸市動物園クリスマスイベント",
-      "castle": "小諸城",
-      "pref": "長野県",
-      "region": "chubu",
-      "type": "体験",
-      "start": "2026-12-19",
-      "end": "2026-12-25",
-      "free": false,
-      "resv": false,
-      "desc": "懐古園内の小諸市動物園でクイズラリーやスノードーム・鹿角アクセサリー作りを行う。23日は休み。",
-      "source": "こもろ観光局",
-      "url": "https://www.komoro-tour.jp/blog/id_28804/"
-    },
-    {
       "name": "第474回 講演会「歴博の狩野派ー収蔵資料からひもとく江戸時代の絵師たちの仕事ー」",
       "castle": "佐倉城",
       "pref": "千葉県",
@@ -2898,6 +2842,90 @@
       "desc": "1月下旬〜2月の金・土曜を中心に計7日、夜の天守を巡る。松本市内の対象ホテル宿泊とセットで予約、各日20人。",
       "source": "国宝松本城（松本城管理事務所）",
       "url": "https://www.matsumoto-castle.jp/topics/10262.html"
+    },
+    {
+      "name": "玉藻公園 年始無料開放（新春イベント）",
+      "castle": "高松城",
+      "pref": "香川県",
+      "region": "chugoku-shikoku",
+      "type": "祭り・パレード",
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "free": true,
+      "resv": false,
+      "desc": "三が日は入園無料。披雲閣や月見櫓の内部公開のほか、鉄砲隊の初撃ちや書き初め大会、かるた大会がある。",
+      "source": "高松市 玉藻公園",
+      "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/shisetsu/park/tamamo/tamamo_kaihou.html"
+    },
+    {
+      "name": "令和9年「松山城でお正月」",
+      "castle": "松山城",
+      "pref": "愛媛県",
+      "region": "chugoku-shikoku",
+      "type": "祭り・パレード",
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "free": false,
+      "resv": false,
+      "desc": "元日の初日の出や獅子舞、豚汁の振る舞い、2日の餅つき、3日の虎舞など、本丸広場や天守で新春行事を行う。",
+      "source": "松山城 公式サイト",
+      "url": "https://www.matsuyamajo.jp/info/8-4-1.html"
+    },
+    {
+      "name": "松山城冬休みクイズラリー～七本槍を集めよう～",
+      "castle": "松山城",
+      "pref": "愛媛県",
+      "region": "chugoku-shikoku",
+      "type": "体験",
+      "start": "2026-12-19",
+      "end": "2027-01-09",
+      "free": true,
+      "resv": false,
+      "desc": "長者ヶ平から本丸広場までの7地点でスマホのクイズに答えてスタンプを集める。全部そろうと記念品がもらえる。",
+      "source": "松山城 公式サイト",
+      "url": "https://www.matsuyamajo.jp/event/post-108.html"
+    },
+    {
+      "name": "《正月特別開催》鋳込み体験",
+      "castle": "吉野ケ里",
+      "pref": "佐賀県",
+      "region": "kyushu",
+      "type": "体験",
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "free": false,
+      "resv": false,
+      "desc": "弥生くらし館で、溶かした金属を型に流して銅鏡や銅鐸などのミニチュアを作る。当日受付で、料金は種類ごとに異なる。",
+      "source": "吉野ヶ里歴史公園",
+      "url": "https://www.yoshinogari.jp/event/tokubetu-ikomi-10.html"
+    },
+    {
+      "name": "【1月開催】ガラス玉でアクセサリーづくり（ストラップ編）",
+      "castle": "吉野ケ里",
+      "pref": "佐賀県",
+      "region": "kyushu",
+      "type": "体験",
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "free": false,
+      "resv": false,
+      "desc": "ガラス玉やビーズでストラップを作る約30分の体験。1日2回、各回先着30名の当日受付で参加費500円。",
+      "source": "吉野ヶ里歴史公園",
+      "url": "https://www.yoshinogari.jp/event/glassdama-dukuri-5.html"
+    },
+    {
+      "name": "参加型アート「ひかりの実」",
+      "castle": "湯築城",
+      "pref": "愛媛県",
+      "region": "chugoku-shikoku",
+      "type": "ライトアップ",
+      "start": "2026-12-18",
+      "end": "2027-01-17",
+      "free": false,
+      "resv": false,
+      "desc": "美術家・髙橋匡太さんの作品。笑顔を描いた約3,000個の実を道後公園の木につるし、日暮れ後にLEDで照らす。",
+      "source": "道後公園 公式サイト",
+      "url": "https://dogokouen.jp/12-24%e3%80%80%e7%b4%843000%e5%80%8b%e3%81%ae%e3%82%84%e3%81%95%e3%81%97%e3%81%84%e5%85%89%e3%81%ab%e5%8c%85%e3%81%be%e3%82%8c%e3%81%a6%e3%80%82%e9%81%93%e5%be%8c%e5%85%ac%e5%9c%92%e3%81%a7%e5%8f%82/"
     }
   ]
 }
