@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "events": [
     {
       "name": "天守4階テーマ展示「新収蔵品展」",
@@ -1206,34 +1206,6 @@
       "url": "https://www.city.kawagoe.saitama.jp/museum/1013715/1017688.html"
     },
     {
-      "name": "岡崎城公園～光結び～",
-      "castle": "岡崎城",
-      "pref": "愛知県",
-      "region": "chubu",
-      "type": "ライトアップ",
-      "start": "2026-12-05",
-      "end": "2026-12-26",
-      "free": false,
-      "resv": false,
-      "desc": "浄瑠璃姫の物語をテーマにした竹灯りを園内約10か所に設置。毎日17時〜20時に点灯。",
-      "source": "岡崎市観光協会",
-      "url": "https://okazaki-kanko.jp/feature/iyeyasuko-seitangekkan/top"
-    },
-    {
-      "name": "家康公生誕祭",
-      "castle": "岡崎城",
-      "pref": "愛知県",
-      "region": "chubu",
-      "type": "祭り・パレード",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "free": false,
-      "resv": false,
-      "desc": "家康の誕生日に岡崎城公園で行う記念行事。13時〜17時30分、夜は乙川河川緑地で花火も。",
-      "source": "岡崎市観光協会",
-      "url": "https://okazaki-kanko.jp/feature/iyeyasuko-seitangekkan/top"
-    },
-    {
       "name": "冬に咲くさくらライトアップ",
       "castle": "弘前城",
       "pref": "青森県",
@@ -1358,20 +1330,6 @@
       "desc": "佐賀城本丸歴史館など旧城下の各会場でひな人形を展示。テーマは「花めぐり」、共通券1,000円。",
       "source": "佐賀城下ひなまつり実行委員会",
       "url": "https://saga-hinamatsuri.jp/"
-    },
-    {
-      "name": "松山城ふるさと講座",
-      "castle": "松山城",
-      "pref": "愛媛県",
-      "region": "chugoku-shikoku",
-      "type": "体験",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "free": false,
-      "resv": false,
-      "desc": "ロープウェイ駅舎2階の会議室で郷土の歴史を学ぶ講座。13時30分〜14時30分、予約不要で出入り自由。",
-      "source": "松山城 公式サイト",
-      "url": "https://www.matsuyamajo.jp/event/12-2.html"
     },
     {
       "name": "【日本城郭研究センター】パネル展「修理図面で読み解く昭和の大修理」",
@@ -1512,20 +1470,6 @@
       "desc": "西南戦争から150年の節目に、熊本城を赤色の特別照明で照らす1夜限りの点灯。22時まで。",
       "source": "熊本城公式サイト（ライトアップスケジュール）",
       "url": "https://castle.kumamoto-guide.jp/illumination/"
-    },
-    {
-      "name": "市民歴史文化講座「そこどこや」宇和島城天守すす払い・正月飾り付け",
-      "castle": "宇和島城",
-      "pref": "愛媛県",
-      "region": "chugoku-shikoku",
-      "type": "体験",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "free": true,
-      "resv": true,
-      "desc": "宇和島城天守で年末のすす払いと正月飾りの飾り付けを手伝う講座。8時〜10時、定員20名で多数なら抽選。",
-      "source": "宇和島市",
-      "url": "https://www.city.uwajima.ehime.jp/event/branding/sokodokoya-r8.html"
     },
     {
       "name": "新春を寿ぐ お正月の会",
@@ -2620,20 +2564,6 @@
       "url": "https://www.rekihaku.ac.jp/event/2027_exhibitions_kikaku_hatamoto.html"
     },
     {
-      "name": "小田原城天守閣 市民無料ウィーク",
-      "castle": "小田原城",
-      "pref": "神奈川県",
-      "region": "kanto",
-      "type": "体験",
-      "start": "2026-12-20",
-      "end": "2026-12-26",
-      "free": true,
-      "resv": false,
-      "desc": "小田原市民は住所確認できる証明書の提示で天守閣と常盤木門SAMURAI館に無料で入れる。NINJA館は対象外。",
-      "source": "小田原城 公式サイト",
-      "url": "https://odawaracastle.com/news/shiminday-2026.html"
-    },
-    {
       "name": "親子で参加大歓迎！左官体験「砂絵制作」と「漆喰塗り」",
       "castle": "駿府城",
       "pref": "静岡県",
@@ -2926,6 +2856,48 @@
       "desc": "美術家・髙橋匡太さんの作品。笑顔を描いた約3,000個の実を道後公園の木につるし、日暮れ後にLEDで照らす。",
       "source": "道後公園 公式サイト",
       "url": "https://dogokouen.jp/12-24%e3%80%80%e7%b4%843000%e5%80%8b%e3%81%ae%e3%82%84%e3%81%95%e3%81%97%e3%81%84%e5%85%89%e3%81%ab%e5%8c%85%e3%81%be%e3%82%8c%e3%81%a6%e3%80%82%e9%81%93%e5%be%8c%e5%85%ac%e5%9c%92%e3%81%a7%e5%8f%82/"
+    },
+    {
+      "name": "飫肥城の除夜の鐘をつく会",
+      "castle": "飫肥城",
+      "pref": "宮崎県",
+      "region": "kyushu",
+      "type": "体験",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "free": false,
+      "resv": false,
+      "desc": "大晦日23:30〜元日0:30に飫肥城の鐘つき堂で除夜の鐘つき。当日13時から先着108名に番号札、獅子舞も。",
+      "source": "飫肥城 公式サイト",
+      "url": "https://obijyo.com/2026/12/25/%e9%a3%ab%e8%82%a5%e5%9f%8e%e3%81%ae%e9%99%a4%e5%a4%9c%e3%81%ae%e9%90%98%e3%82%92%e3%81%a4%e3%81%8f%e4%bc%9a%e3%81%ae%e9%96%8b%e5%82%ac-2/"
+    },
+    {
+      "name": "知る つくる 味わう 沖縄の伝統的な食文化",
+      "castle": "首里城",
+      "pref": "沖縄県",
+      "region": "kyushu",
+      "type": "グルメ・物産",
+      "start": "2026-12-26",
+      "end": "2026-12-27",
+      "free": true,
+      "resv": false,
+      "desc": "首里杜館地下1階で9:00〜18:00。琉球料理のミニ講座と試食、粘土の花ぼうる作り体験、展示など。無料。",
+      "source": "首里城公園（沖縄美ら島財団）",
+      "url": "https://oki-park.jp/shurijo/events/detail/11623"
+    },
+    {
+      "name": "首里城で鬼瓦をつくろう！固まる粘土のシーサータペストリーワークショップ",
+      "castle": "首里城",
+      "pref": "沖縄県",
+      "region": "kyushu",
+      "type": "体験",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "free": false,
+      "resv": false,
+      "desc": "首里杜館1階で粘土の鬼瓦やシーサーの壁飾りを作る。1日3回、事前2,500円・当日3,000円。トークショーも。",
+      "source": "首里城公園（沖縄美ら島財団）",
+      "url": "https://oki-park.jp/shurijo/events/detail/11629"
     }
   ]
 }
