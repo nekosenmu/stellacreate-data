@@ -1,20 +1,6 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "events": [
-    {
-      "name": "天守4階テーマ展示「新収蔵品展」",
-      "castle": "今治城",
-      "pref": "愛媛県",
-      "region": "chugoku-shikoku",
-      "type": "展示",
-      "start": "2026-01-01",
-      "end": "2026-12-27",
-      "free": false,
-      "resv": false,
-      "desc": "天守4階で、近年収蔵した絵画や藩の古文書、道中図など11点を紹介するテーマ展示。",
-      "source": "今治市（今治城）",
-      "url": "https://www.city.imabari.ehime.jp/museum/imabarijo/event/event.html?p=1947"
-    },
     {
       "name": "広島城周遊謎解きゲーム「鯉城に眠る古文書の謎」",
       "castle": "広島城",
@@ -28,20 +14,6 @@
       "desc": "城内を巡って手がかりを集め、古文書の謎を解く周遊型ゲーム。二の丸で受付、所要60〜90分。",
       "source": "広島城 公式サイト",
       "url": "https://hiroshimacastle.jp/2507/"
-    },
-    {
-      "name": "天守2階パネル展「豊臣兄弟と今治」",
-      "castle": "今治城",
-      "pref": "愛媛県",
-      "region": "chugoku-shikoku",
-      "type": "展示",
-      "start": "2026-05-15",
-      "end": "2026-12-27",
-      "free": false,
-      "resv": false,
-      "desc": "天守2階で、戦国期の今治と豊臣兄弟の関わりをパネルで紹介。大河ドラマに合わせ内容を更新。",
-      "source": "今治市（今治城）",
-      "url": "https://www.city.imabari.ehime.jp/museum/imabarijo/event/event.html?p=2005"
     },
     {
       "name": "発掘調査の様子を公開中！（本丸御殿「奥」）",
@@ -182,20 +154,6 @@
       "desc": "17時〜22時、姫路城三の丸広場などを光で演出。12/7以降は演出を一部変更。観覧無料。",
       "source": "姫路観光コンベンションビューロー",
       "url": "https://www.himeji-kanko.jp/event/2002/"
-    },
-    {
-      "name": "和歌山城 光と幻想の夜",
-      "castle": "和歌山城",
-      "pref": "和歌山県",
-      "region": "kinki",
-      "type": "ライトアップ",
-      "start": "2026-11-21",
-      "end": "2026-12-27",
-      "free": false,
-      "resv": false,
-      "desc": "17〜21時、二の丸庭園に光るクジラや魚、雲海の演出が登場。木々や園路も照らされる。",
-      "source": "和歌山市 祭り・イベント",
-      "url": "https://www.city.wakayama.wakayama.jp/kankou/1010182/1065599.html"
     },
     {
       "name": "館蔵品展「新資料展」",
@@ -989,9 +947,9 @@
       "type": "ライトアップ",
       "start": "2026-12-01",
       "end": "2027-02-28",
-      "free": false,
+      "free": true,
       "resv": false,
-      "desc": "星形の五稜郭跡の堀を電球で縁取る冬の恒例行事。日没から19時（予定）まで点灯し、タワーから全景を望める。",
+      "desc": "星形の五稜郭跡を約2000個の電球で描く冬の催し。今季は石垣修理のため堀の外側で点灯し、日没〜19時。",
       "source": "函館市公式観光情報はこぶら",
       "url": "https://www.hakobura.jp/features/434"
     },
@@ -1160,8 +1118,8 @@
       "free": false,
       "resv": false,
       "desc": "弘前公園内の市立博物館で、昭和の弘前で親しまれた百貨店「かくは宮川」の歩みをたどる企画展。",
-      "source": "弘前市立博物館（令和8年度年間案内）",
-      "url": "https://city.hirosaki.aomori.jp/hakubutsukan/R8nenkanannai.pdf"
+      "source": "弘前市立博物館",
+      "url": "https://www.city.hirosaki.aomori.jp/hakubutsukan/2027-0109-0307.html"
     },
     {
       "name": "ミニ展示「伊賀衆から伊賀者へ-集団から個人への移り変わり-」（前期）",
@@ -1218,20 +1176,6 @@
       "desc": "弘前公園追手門付近の外濠で、雪の積もった桜の枝を桜色に照らす。日没〜21時30分、無料。",
       "source": "青森県観光国際交流機構",
       "url": "https://aomori-tourism.com/event/detail_8176.html"
-    },
-    {
-      "name": "特別陳列Ⅴ「豊臣の城3 坂本城と大津城」",
-      "castle": "安土城",
-      "pref": "滋賀県",
-      "region": "kinki",
-      "type": "展示",
-      "start": "2026-10-10",
-      "end": "2026-12-27",
-      "free": false,
-      "resv": false,
-      "desc": "安土城考古博物館で豊臣期の坂本城と大津城を紹介。9〜17時、月曜休館、入館料が必要。",
-      "source": "滋賀県立安土城考古博物館",
-      "url": "https://azuchi-museum.or.jp/"
     },
     {
       "name": "姫路城下町マラソン",
@@ -1486,20 +1430,6 @@
       "url": "https://www.kochi-johaku.jp/program/9247/"
     },
     {
-      "name": "子どもかるた教室",
-      "castle": "徳島城",
-      "pref": "徳島県",
-      "region": "chugoku-shikoku",
-      "type": "体験",
-      "start": "2026-12-13",
-      "end": "2026-12-27",
-      "free": true,
-      "resv": true,
-      "desc": "小学3〜6年生向けのかるた教室。12月13・20・27日の日曜に徳島城博物館で開く。電話申込。",
-      "source": "徳島市（徳島城博物館）",
-      "url": "https://www.city.tokushima.tokushima.jp/johaku/moyoushimono/R08_karutakyoushitsu.html"
-    },
-    {
       "name": "新春かるた大会（団体戦）",
       "castle": "徳島城",
       "pref": "徳島県",
@@ -1568,20 +1498,6 @@
       "desc": "徳島城博物館で2日間だけ能面を展示する。21日には能の公演「城博能」もある。",
       "source": "徳島市（徳島城博物館）",
       "url": "https://www.city.tokushima.tokushima.jp/johaku/event_calendar/index.html"
-    },
-    {
-      "name": "【事前先着申込制】まゆ玉を使った干支飾りづくり",
-      "castle": "吉野ケ里",
-      "pref": "佐賀県",
-      "region": "kyushu",
-      "type": "体験",
-      "start": "2026-12-26",
-      "end": "2026-12-27",
-      "free": false,
-      "resv": true,
-      "desc": "繭玉を材料に来年の干支の飾りを作る工作体験。200円、先着順の事前申込制。",
-      "source": "吉野ヶ里歴史公園",
-      "url": "https://www.yoshinogari.jp/event/eto-uma-1.html"
     },
     {
       "name": "【事前先着申込制】土器復元体験(複製品)",
@@ -1832,20 +1748,6 @@
       "free": false,
       "resv": false,
       "desc": "仙台市博物館の常設展で、市指定文化財の水玉模様の陣羽織を期間を限って公開する。",
-      "source": "仙台市博物館",
-      "url": "https://www.city.sendai.jp/museum/tenji/tokubetsuten/nendo/nendobetsu-r08.html"
-    },
-    {
-      "name": "仙台市指定文化財 朱皺漆紫糸素懸威六枚胴具足",
-      "castle": "仙台城",
-      "pref": "宮城県",
-      "region": "tohoku",
-      "type": "展示",
-      "start": "2026-11-17",
-      "end": "2026-12-27",
-      "free": false,
-      "resv": false,
-      "desc": "上杉謙信所用と伝わる市指定文化財の具足を三宝荒神形兜とともに常設展で期間限定公開。",
       "source": "仙台市博物館",
       "url": "https://www.city.sendai.jp/museum/tenji/tokubetsuten/nendo/nendobetsu-r08.html"
     },
@@ -2186,20 +2088,6 @@
       "url": "https://www.kunaicho.go.jp/visit/sanga/sanga01.html"
     },
     {
-      "name": "岡崎城公園から街をきれいに～岡崎城でプロギング～",
-      "castle": "岡崎城",
-      "pref": "愛知県",
-      "region": "chubu",
-      "type": "体験",
-      "start": "2026-12-27",
-      "end": "2026-12-27",
-      "free": true,
-      "resv": true,
-      "desc": "ジョギングしながらごみを拾うプロギング。家康館横に集合し10時〜12時、無料、先着15名で要申込。",
-      "source": "岡崎市観光協会",
-      "url": "https://okazaki-kanko.jp/okazaki-park/program/5044"
-    },
-    {
       "name": "令和9年小田原市消防出初式",
       "castle": "小田原城",
       "pref": "神奈川県",
@@ -2282,20 +2170,6 @@
       "desc": "親子で天守まで歩き、石垣や守りの工夫を学ぶ松江歴史館の催し。13時〜、無料、2/28までに申込・抽選。",
       "source": "松江歴史館",
       "url": "https://matsu-reki.jp/event/2027shirowalk/"
-    },
-    {
-      "name": "「安芸ひろしま戦国絵巻」第二回「厳島の戦い」",
-      "castle": "広島城",
-      "pref": "広島県",
-      "region": "chugoku-shikoku",
-      "type": "祭り・パレード",
-      "start": "2026-12-27",
-      "end": "2026-12-27",
-      "free": true,
-      "resv": false,
-      "desc": "安芸ひろしま武将隊が厳島の戦いを題材に演じる戦国劇。13時半から二の丸で上演、予約不要・無料。",
-      "source": "広島城 公式サイト",
-      "url": "https://hiroshimacastle.jp/3203/"
     },
     {
       "name": "パラアートえひめ2026まちなかアートギャラリー",
@@ -2408,20 +2282,6 @@
       "desc": "12月31日夜から1月4日朝まで、日没30分後から翌朝6時まで今治城を夜通し照らす年末年始の点灯。",
       "source": "今治市（今治城）",
       "url": "https://www.city.imabari.ehime.jp/museum/imabarijo/event/oshirase.html?p=2117"
-    },
-    {
-      "name": "門松づくり講座",
-      "castle": "湯築城",
-      "pref": "愛媛県",
-      "region": "chugoku-shikoku",
-      "type": "体験",
-      "start": "2026-12-27",
-      "end": "2026-12-27",
-      "free": false,
-      "resv": true,
-      "desc": "12月27日13時から道後公園で、正月用の門松を自分で作る講座。予約制で、作った門松は持ち帰れる。",
-      "source": "道後公園（湯築城資料館）",
-      "url": "https://dogokouen.jp/12-27%e3%80%80%e9%96%80%e6%9d%be%e3%81%a5%e3%81%8f%e3%82%8a%e8%ac%9b%e5%ba%a7/"
     },
     {
       "name": "煎茶滴滴（野外アート展 野点）",
@@ -2648,20 +2508,6 @@
       "url": "https://www.pref.shiga.lg.jp/sd00/press-release/aduchi/35126.html"
     },
     {
-      "name": "出張版どんぶらこin和歌山",
-      "castle": "和歌山城",
-      "pref": "和歌山県",
-      "region": "kinki",
-      "type": "グルメ・物産",
-      "start": "2026-12-26",
-      "end": "2026-12-27",
-      "free": false,
-      "resv": false,
-      "desc": "砂の丸広場で古着のフリーマーケットを開催。県内外の古着店が出店する和歌山初開催の催し。10〜16時予定。",
-      "source": "史跡和歌山城",
-      "url": "https://wakayamajo.jp/event/2143/"
-    },
-    {
       "name": "大手まんぢゅう配布",
       "castle": "岡山城",
       "pref": "岡山県",
@@ -2872,32 +2718,172 @@
       "url": "https://obijyo.com/2026/12/25/%e9%a3%ab%e8%82%a5%e5%9f%8e%e3%81%ae%e9%99%a4%e5%a4%9c%e3%81%ae%e9%90%98%e3%82%92%e3%81%a4%e3%81%8f%e4%bc%9a%e3%81%ae%e9%96%8b%e5%82%ac-2/"
     },
     {
-      "name": "知る つくる 味わう 沖縄の伝統的な食文化",
-      "castle": "首里城",
-      "pref": "沖縄県",
-      "region": "kyushu",
-      "type": "グルメ・物産",
-      "start": "2026-12-26",
-      "end": "2026-12-27",
-      "free": true,
-      "resv": false,
-      "desc": "首里杜館地下1階で9:00〜18:00。琉球料理のミニ講座と試食、粘土の花ぼうる作り体験、展示など。無料。",
-      "source": "首里城公園（沖縄美ら島財団）",
-      "url": "https://oki-park.jp/shurijo/events/detail/11623"
-    },
-    {
-      "name": "首里城で鬼瓦をつくろう！固まる粘土のシーサータペストリーワークショップ",
-      "castle": "首里城",
-      "pref": "沖縄県",
-      "region": "kyushu",
-      "type": "体験",
-      "start": "2026-12-27",
-      "end": "2026-12-27",
+      "name": "第28回会津絵ろうそくまつり～ゆきほたる～",
+      "castle": "会津若松城",
+      "pref": "福島県",
+      "region": "tohoku",
+      "type": "ライトアップ",
+      "start": "2027-02-12",
+      "end": "2027-02-13",
       "free": false,
       "resv": false,
-      "desc": "首里杜館1階で粘土の鬼瓦やシーサーの壁飾りを作る。1日3回、事前2,500円・当日3,000円。トークショーも。",
-      "source": "首里城公園（沖縄美ら島財団）",
-      "url": "https://oki-park.jp/shurijo/events/detail/11629"
+      "desc": "鶴ヶ城を主会場に絵ろうそくの灯りで城内を彩る冬の祭り。17時点灯式、17時半〜20時半に開催。",
+      "source": "会津まつり協会",
+      "url": "https://aizumatsuri.jp/erousoku-matsuri"
+    },
+    {
+      "name": "テーマ展 大島高任生誕200年記念「盛岡藩士大島家と日新堂」",
+      "castle": "盛岡城",
+      "pref": "岩手県",
+      "region": "tohoku",
+      "type": "展示",
+      "start": "2027-01-20",
+      "end": "2027-04-19",
+      "free": false,
+      "resv": false,
+      "desc": "生誕200年の大島高任にちなみ、盛岡藩士大島家と日新堂ゆかりの資料をもりおか歴史文化館で紹介。",
+      "source": "もりおか歴史文化館",
+      "url": "https://www.morireki.jp/exhibition_info/"
+    },
+    {
+      "name": "特別展「南部鉄器展」",
+      "castle": "盛岡城",
+      "pref": "岩手県",
+      "region": "tohoku",
+      "type": "展示",
+      "start": "2027-03-06",
+      "end": "2027-03-28",
+      "free": false,
+      "resv": false,
+      "desc": "盛岡城跡そばのもりおか歴史文化館で、盛岡を代表する伝統工芸・南部鉄器を取り上げる特別展。",
+      "source": "もりおか歴史文化館",
+      "url": "https://www.morireki.jp/exhibition_info/"
+    },
+    {
+      "name": "なつかしの遊び場コーナー",
+      "castle": "仙台城",
+      "pref": "宮城県",
+      "region": "tohoku",
+      "type": "体験",
+      "start": "2026-12-22",
+      "end": "2027-02-23",
+      "free": false,
+      "resv": false,
+      "desc": "仙台市博物館2階の特設スペースで福笑いやかるた、すごろくなど昔遊びを体験。常設展観覧券が必要。",
+      "source": "仙台市博物館",
+      "url": "https://www.city.sendai.jp/museum/shisetsuannai/huyuhaku2026.html"
+    },
+    {
+      "name": "第49回仙台市史講座「南から見た平泉」",
+      "castle": "仙台城",
+      "pref": "宮城県",
+      "region": "tohoku",
+      "type": "体験",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "free": true,
+      "resv": true,
+      "desc": "三の丸跡の仙台市博物館ホールで平泉をテーマに東北大学教授が講演。無料・事前申込制で多数なら抽選。",
+      "source": "仙台市博物館",
+      "url": "https://www.city.sendai.jp/museum/shisetsuannai/huyuhaku2026.html"
+    },
+    {
+      "name": "小田原城天守閣特別展「北条氏政－大途の目指した国家－」",
+      "castle": "小田原城",
+      "pref": "神奈川県",
+      "region": "kanto",
+      "type": "展示",
+      "start": "2027-01-30",
+      "end": "2027-03-07",
+      "free": false,
+      "resv": false,
+      "desc": "北条氏4代当主・氏政の歩みと領国づくりを古文書を中心に天守閣でたどる特別展。展示解説も予定。",
+      "source": "小田原城天守閣",
+      "url": "https://odawaracastle.com/news/ujimasa.html"
+    },
+    {
+      "name": "甲冑試着体験",
+      "castle": "岡崎城",
+      "pref": "愛知県",
+      "region": "chubu",
+      "type": "体験",
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "free": true,
+      "resv": false,
+      "desc": "正月三が日に三河武士のやかた家康館の入口ホールで、家康の甲冑レプリカなどを着られる体験。",
+      "source": "岡崎市観光協会",
+      "url": "https://okazaki-kanko.jp/okazaki-park/program/5330"
+    },
+    {
+      "name": "ポニー乗馬体験",
+      "castle": "岡崎城",
+      "pref": "愛知県",
+      "region": "chubu",
+      "type": "体験",
+      "start": "2027-01-02",
+      "end": "2027-01-04",
+      "free": false,
+      "resv": false,
+      "desc": "岡崎公園二の丸広場で、係員が引く小型ポニーに乗って園内をめぐる。1回500円、雨天中止。",
+      "source": "岡崎市観光協会",
+      "url": "https://okazaki-kanko.jp/okazaki-park/program/5331"
+    },
+    {
+      "name": "鏡開き（彦根城 年末年始の行事）",
+      "castle": "彦根城",
+      "pref": "滋賀県",
+      "region": "kinki",
+      "type": "祭り・パレード",
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "free": true,
+      "resv": false,
+      "desc": "城内に供えた鏡餅を下げる新春行事。11時頃から券売所で餅を配り、なくなり次第終了。",
+      "source": "彦根市",
+      "url": "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/8/2_1/3/event_information/26678.html"
+    },
+    {
+      "name": "ミニ展示「伊賀衆から伊賀者へ-集団から個人への移り変わり-」（後期）",
+      "castle": "伊賀上野城",
+      "pref": "三重県",
+      "region": "kinki",
+      "type": "展示",
+      "start": "2027-01-25",
+      "end": "2027-07-22",
+      "free": false,
+      "resv": false,
+      "desc": "上野公園内の伊賀流忍者博物館で開く展示の後期。戦国の伊賀衆が江戸期の伊賀者へ変わる過程を紹介。",
+      "source": "観光三重",
+      "url": "https://www.kankomie.or.jp/event/43986"
+    },
+    {
+      "name": "猫城主さんじゅーろー仕事始め！高梁稲荷神社へ初詣",
+      "castle": "備中松山城",
+      "pref": "岡山県",
+      "region": "chugoku-shikoku",
+      "type": "祭り・パレード",
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "free": true,
+      "resv": false,
+      "desc": "猫城主さんじゅーろーが朝に高梁稲荷神社で祈祷を受け、午後に備中松山城へ登城して仕事始め。",
+      "source": "岡山観光WEB",
+      "url": "https://www.okayama-kanko.jp/event/detail_100626.html"
+    },
+    {
+      "name": "金沢城公園 年末年始の夜間開園・ライトアップ",
+      "castle": "金沢城",
+      "pref": "石川県",
+      "region": "chubu",
+      "type": "ライトアップ",
+      "start": "2026-12-29",
+      "end": "2027-01-02",
+      "free": true,
+      "resv": false,
+      "desc": "菱櫓や河北門、玉泉院丸庭園を日没〜21時に照らす。大晦日から元日にかけては夜通し開園。",
+      "source": "石川県金沢城・兼六園管理事務所",
+      "url": "https://shiro-niwa.pref.ishikawa.lg.jp/kanazawa-castle/_wp/wp-content/uploads/2026/12/61d9901d1a568cd83e68c15229500a75.pdf"
     }
   ]
 }
