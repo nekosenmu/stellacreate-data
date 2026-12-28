@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "events": [
     {
       "name": "広島城周遊謎解きゲーム「鯉城に眠る古文書の謎」",
@@ -196,20 +196,6 @@
       "desc": "板野郡吹田村を例に、阿波の村をまとめた庄屋の姿を紹介する徳島城博物館の冬の企画展。",
       "source": "徳島市（徳島城博物館）",
       "url": "https://www.city.tokushima.tokushima.jp/johaku/tokubetsutenji/index.html"
-    },
-    {
-      "name": "干支（ひつじ）の色付け",
-      "castle": "岡山城",
-      "pref": "岡山県",
-      "region": "chugoku-shikoku",
-      "type": "体験",
-      "start": "2026-12-01",
-      "end": "2026-12-28",
-      "free": false,
-      "resv": true,
-      "desc": "岡山城備前焼工房で、素焼きの未の置物に色を付ける。1体700円・予約制だが、すでに定員に達した。",
-      "source": "岡山城",
-      "url": "https://okayama-castle.jp/5852/"
     },
     {
       "name": "コーナー展示「岡山城再建60周年！ いただきもの・あずかりもの」パート③",
@@ -2884,6 +2870,20 @@
       "desc": "菱櫓や河北門、玉泉院丸庭園を日没〜21時に照らす。大晦日から元日にかけては夜通し開園。",
       "source": "石川県金沢城・兼六園管理事務所",
       "url": "https://shiro-niwa.pref.ishikawa.lg.jp/kanazawa-castle/_wp/wp-content/uploads/2026/12/61d9901d1a568cd83e68c15229500a75.pdf"
+    },
+    {
+      "name": "博物館歴史講座「川越の近代」",
+      "castle": "川越城",
+      "pref": "埼玉県",
+      "region": "kanto",
+      "type": "体験",
+      "start": "2027-02-14",
+      "end": "2027-02-28",
+      "free": false,
+      "resv": true,
+      "desc": "2/14・21・28の全3回、川越市立博物館で明治〜昭和の川越の歩みを学ぶ講座。受講料300円、事前申込・抽選。",
+      "source": "川越市立博物館",
+      "url": "https://www.city.kawagoe.saitama.jp/museum/1013715/1017747.html"
     }
   ]
 }
