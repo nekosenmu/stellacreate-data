@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "events": [
     {
       "name": "広島城周遊謎解きゲーム「鯉城に眠る古文書の謎」",
@@ -238,20 +238,6 @@
       "desc": "鹿児島城本丸跡の黎明館で、約900年にわたる薩摩刀の歩みを名工の作品でたどる。一般430円。",
       "source": "鹿児島県歴史・美術センター黎明館",
       "url": "https://www.pref.kagoshima.jp/reimeikan/kikakuten_swordsofsatsuma.html"
-    },
-    {
-      "name": "天守内への入城・一部公開（12月期間）",
-      "castle": "丸岡城",
-      "pref": "福井県",
-      "region": "chubu",
-      "type": "展示",
-      "start": "2026-12-12",
-      "end": "2026-12-31",
-      "free": false,
-      "resv": false,
-      "desc": "大規模修理中の天守に期間限定で入城でき、内部の一部を見学できる。",
-      "source": "丸岡城 公式サイト",
-      "url": "https://maruoka-castle.jp/news/20260731-333/"
     },
     {
       "name": "松本城プロジェクションマッピング2026-2027",
@@ -1570,20 +1556,6 @@
       "url": "https://www.pref.shiga.lg.jp/sa00/35262.html"
     },
     {
-      "name": "除夜の鐘をつく集い",
-      "castle": "彦根城",
-      "pref": "滋賀県",
-      "region": "kinki",
-      "type": "体験",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "free": false,
-      "resv": false,
-      "desc": "大晦日の夜、彦根城の時報鐘で除夜の鐘をつく。22時30分から表門券売所で当日受付。",
-      "source": "国宝彦根城 公式サイト",
-      "url": "https://hikonecastle.com/news.html"
-    },
-    {
       "name": "名古屋城冬まつり（2027年新春）",
       "castle": "名古屋城",
       "pref": "愛知県",
@@ -2898,6 +2870,76 @@
       "desc": "昼は城内の桜観賞や物産展、夜18〜22時は内堀石垣約600mのプロジェクションマッピングと桜のライトアップ。夜は別料金。",
       "source": "京都市 報道発表",
       "url": "https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000361/361194/hodo.pdf"
+    },
+    {
+      "name": "岡山クイズラリー2027",
+      "castle": "岡山城",
+      "pref": "岡山県",
+      "region": "chugoku-shikoku",
+      "type": "体験",
+      "start": "2027-01-05",
+      "end": "2027-02-28",
+      "free": true,
+      "resv": false,
+      "desc": "岡山城・足守プラザ・たけべ八幡温泉の3か所で3択クイズに答え、抽選で特産品が当たる。参加無料、岡山城は入館料要。",
+      "source": "岡山城公式ウェブサイト",
+      "url": "https://okayama-castle.jp/6166/"
+    },
+    {
+      "name": "令和9年 岡山市消防出初式",
+      "castle": "岡山城",
+      "pref": "岡山県",
+      "region": "chugoku-shikoku",
+      "type": "祭り・パレード",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "free": false,
+      "resv": false,
+      "desc": "1/10の9時30分〜11時、岡山城周辺で式典や消防車両展示。はしご車搭乗は小学生80名に当日整理券を配布。",
+      "source": "岡山城公式ウェブサイト",
+      "url": "https://okayama-castle.jp/6173/"
+    },
+    {
+      "name": "岡山城再建60周年×Re:valeコラボライトアップ",
+      "castle": "岡山城",
+      "pref": "岡山県",
+      "region": "chugoku-shikoku",
+      "type": "ライトアップ",
+      "start": "2027-01-22",
+      "end": "2027-03-14",
+      "free": true,
+      "resv": false,
+      "desc": "1/22・23、2/13・14、3/13・14に天守をピンクまたはグリーンで照らす。点灯は日没〜24時、変更の場合あり。",
+      "source": "岡山城公式ウェブサイト",
+      "url": "https://okayama-castle.jp/6160/"
+    },
+    {
+      "name": "館蔵品展ギャラリートーク",
+      "castle": "松江城",
+      "pref": "島根県",
+      "region": "chugoku-shikoku",
+      "type": "展示",
+      "start": "2027-01-23",
+      "end": "2027-04-03",
+      "free": false,
+      "resv": false,
+      "desc": "松江歴史館の城図集展を学芸員が解説。1/23・2/14・3/4・4/3の14〜15時、予約不要、観覧券が必要。",
+      "source": "松江歴史館",
+      "url": "https://matsu-reki.jp/event/gt/"
+    },
+    {
+      "name": "最強の要塞「津山城」をめぐる・レトロな町並みをぶらり散策（城東・城西）コース",
+      "castle": "津山城",
+      "pref": "岡山県",
+      "region": "chugoku-shikoku",
+      "type": "体験",
+      "start": "2027-03-07",
+      "end": "2027-03-28",
+      "free": true,
+      "resv": false,
+      "desc": "3月の毎週日曜13時30分、津山観光センター発。地元ガイドと津山城か町並みを約2時間歩く。無料・予約不要。",
+      "source": "岡山観光WEB（津山市観光協会）",
+      "url": "https://www.okayama-kanko.jp/event/detail_1002251.html"
     }
   ]
 }
