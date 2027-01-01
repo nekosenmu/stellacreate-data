@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "events": [
     {
       "name": "広島城周遊謎解きゲーム「鯉城に眠る古文書の謎」",
@@ -268,20 +268,6 @@
       "url": "https://saga-museum.jp/nagoya/docs/nagoyacastle_schedule2026.pdf"
     },
     {
-      "name": "和歌山城の新春初登閣",
-      "castle": "和歌山城",
-      "pref": "和歌山県",
-      "region": "kinki",
-      "type": "体験",
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "free": true,
-      "resv": false,
-      "desc": "元日6〜9時に天守閣を無料開放し初日の出を望める。先着1000名にかわらけを配布、未年の記念スタンプも。",
-      "source": "史跡和歌山城",
-      "url": "https://wakayamajo.jp/official-event/2076/"
-    },
-    {
       "name": "福を呼ぶ 城博のお正月",
       "castle": "高知城",
       "pref": "高知県",
@@ -434,20 +420,6 @@
       "desc": "受付事務所横の広場で10:00〜13:00に開催。参加無料（入城料は別途）、雨天中止。",
       "source": "中城城跡共同管理協議会",
       "url": "https://www.nakagusuku-jo.jp/xo_event/%e4%b8%ad%e5%9f%8e%e5%9f%8e%e8%b7%a1%e3%83%84%e3%83%af%e3%83%96%e3%82%ad%e3%81%be%e3%81%a4%e3%82%8a2027"
-    },
-    {
-      "name": "2027年初日の出観覧",
-      "castle": "中城城",
-      "pref": "沖縄県",
-      "region": "kyushu",
-      "type": "体験",
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "free": true,
-      "resv": false,
-      "desc": "元日は6:00に開門し城跡から初日の出を観覧できる。8:30までは入場無料。懐中電灯持参を。",
-      "source": "中城城跡共同管理協議会",
-      "url": "https://www.nakagusuku-jo.jp/xo_event/2027%e5%b9%b4%e5%88%9d%e6%97%a5%e3%81%ae%e5%87%ba%e8%a6%b3%e8%a6%a7%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85"
     },
     {
       "name": "グスクぬ星空",
@@ -856,20 +828,6 @@
       "url": "https://wakayamajo.jp/official-event/1395/"
     },
     {
-      "name": "第48回新春つれもて歩こう走ろう会",
-      "castle": "和歌山城",
-      "pref": "和歌山県",
-      "region": "kinki",
-      "type": "体験",
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "free": false,
-      "resv": false,
-      "desc": "元日に砂の丸広場を出発し、城の周りを歩く・走る新春行事。早く着いた人には干支のメダルを贈る。",
-      "source": "和歌山市 令和8年度イベントスケジュール",
-      "url": "https://www.city.wakayama.wakayama.jp/kankou/1010182/1049808.html"
-    },
-    {
       "name": "TRAVEL in OKAYAMA CASTLE ～Re:valeとめぐる、晴レの国～",
       "castle": "岡山城",
       "pref": "岡山県",
@@ -980,34 +938,6 @@
       "desc": "佐賀城本丸歴史館で毎月第2土曜に行う衣装体験。2月13日の10時半〜12時と13時半〜16時（受付15時まで）。",
       "source": "佐賀県立佐賀城本丸歴史館",
       "url": "https://saga-museum.jp/sagajou/event/004899.html"
-    },
-    {
-      "name": "熊本城 謹賀新年 終夜ライトアップ",
-      "castle": "熊本城",
-      "pref": "熊本県",
-      "region": "kyushu",
-      "type": "ライトアップ",
-      "start": "2026-12-31",
-      "end": "2027-01-01",
-      "free": false,
-      "resv": false,
-      "desc": "大晦日の夜、熊本城天守閣を白一色で日没から元日の日の出まで終夜点灯する謹賀新年の特別ライトアップ。",
-      "source": "熊本城公式サイト",
-      "url": "https://castle.kumamoto-guide.jp/illumination/"
-    },
-    {
-      "name": "鶴ヶ城元旦登閣",
-      "castle": "会津若松城",
-      "pref": "福島県",
-      "region": "tohoku",
-      "type": "体験",
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "free": false,
-      "resv": false,
-      "desc": "元日の午前0時から2時30分まで天守閣を特別に開け、新年最初の登閣ができる恒例行事。大人410円。",
-      "source": "会津若松観光ビューロー",
-      "url": "https://www.aizukanko.com/event/89"
     },
     {
       "name": "黄泉のツガイ×高取城 クロスワードクイズラリー",
@@ -2088,20 +2018,6 @@
       "url": "https://shurijo-event-2026.jp/"
     },
     {
-      "name": "新春書初め",
-      "castle": "松本城",
-      "pref": "長野県",
-      "region": "chubu",
-      "type": "体験",
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "free": false,
-      "resv": false,
-      "desc": "元日の10:30と13:00の2回、本丸庭園で書初めができる。各回100人、道具は貸出。雨雪時は中止。",
-      "source": "国宝松本城（松本城管理事務所）",
-      "url": "https://www.matsumoto-castle.jp/topics/7466.html"
-    },
-    {
       "name": "第473回 歴博講演会「在外日本資料から見える《世界》」",
       "castle": "佐倉城",
       "pref": "千葉県",
@@ -2298,34 +2214,6 @@
       "url": "https://oki-park.jp/shurijo/events/detail/11583"
     },
     {
-      "name": "小田原城天守閣 元旦特別開館",
-      "castle": "小田原城",
-      "pref": "神奈川県",
-      "region": "kanto",
-      "type": "体験",
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "free": false,
-      "resv": false,
-      "desc": "元日に小田原城天守閣を特別に開館し、9時〜17時に入館できる。SAMURAI館と甲冑着付体験はこの日休み。",
-      "source": "小田原城 公式サイト",
-      "url": "https://odawaracastle.com/news/tower-NewYear-2027.html"
-    },
-    {
-      "name": "島原城年越しイベント",
-      "castle": "島原城",
-      "pref": "長崎県",
-      "region": "kyushu",
-      "type": "祭り・パレード",
-      "start": "2026-12-31",
-      "end": "2027-01-01",
-      "free": true,
-      "resv": false,
-      "desc": "12/31の22時〜元日1時に本丸で開催。入場無料で屋台や除夜の鐘つき、天守の夜間公開（有料）も。",
-      "source": "島原城 公式サイト",
-      "url": "https://shimabarajou.com/topics/general/countdown26-27"
-    },
-    {
       "name": "島原城刀剣展",
       "castle": "島原城",
       "pref": "長崎県",
@@ -2480,20 +2368,6 @@
       "url": "https://okayama-castle.jp/6058/"
     },
     {
-      "name": "2027年 岩国城ロープウエー・初日の出運転＆書初めパフォーマンス",
-      "castle": "岩国城",
-      "pref": "山口県",
-      "region": "chugoku-shikoku",
-      "type": "体験",
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "free": false,
-      "resv": false,
-      "desc": "元日はロープウエーが6時30分から運転し、岩国城も6時45分に開館。山頂で初日の出を望め、書初めの披露も。",
-      "source": "岩国市観光振興課",
-      "url": "https://kankou.iwakuni-city.net/%E4%BB%A4%E5%92%8C%EF%BC%992026%E5%B9%B4%E3%80%80%E5%B2%A9%E5%9B%BD%E5%9F%8E%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%83%BC%E3%83%BB%E5%88%9D%E6%97%A5%E3%81%AE%E5%87%BA%E9%81%8B%E8%BB%A2.html"
-    },
-    {
       "name": "よさこい高知 宵の舞～冬の陣～",
       "castle": "高知城",
       "pref": "高知県",
@@ -2548,20 +2422,6 @@
       "desc": "園内のどんぐりや枝でカレンダーを作る。西口近くで1日2回、各10人、1,500円と入園料。",
       "source": "吉野ヶ里歴史公園",
       "url": "https://www.yoshinogari.jp/event/petbottle-rocket-5.html"
-    },
-    {
-      "name": "熊本城 迎春行事",
-      "castle": "熊本城",
-      "pref": "熊本県",
-      "region": "kyushu",
-      "type": "祭り・パレード",
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "free": true,
-      "resv": false,
-      "desc": "元日に天守閣前広場で獅子舞や太鼓、おもてなし武将隊の演舞など。この日は入園無料、9時に北口で開門。",
-      "source": "熊本城公式サイト",
-      "url": "https://castle.kumamoto-guide.jp/news/detail/1504"
     },
     {
       "name": "国宝松本城天守ナイトツアー（市内宿泊者限定）",
@@ -2660,20 +2520,6 @@
       "desc": "美術家・髙橋匡太さんの作品。笑顔を描いた約3,000個の実を道後公園の木につるし、日暮れ後にLEDで照らす。",
       "source": "道後公園 公式サイト",
       "url": "https://dogokouen.jp/12-24%e3%80%80%e7%b4%843000%e5%80%8b%e3%81%ae%e3%82%84%e3%81%95%e3%81%97%e3%81%84%e5%85%89%e3%81%ab%e5%8c%85%e3%81%be%e3%82%8c%e3%81%a6%e3%80%82%e9%81%93%e5%be%8c%e5%85%ac%e5%9c%92%e3%81%a7%e5%8f%82/"
-    },
-    {
-      "name": "飫肥城の除夜の鐘をつく会",
-      "castle": "飫肥城",
-      "pref": "宮崎県",
-      "region": "kyushu",
-      "type": "体験",
-      "start": "2026-12-31",
-      "end": "2027-01-01",
-      "free": false,
-      "resv": false,
-      "desc": "大晦日23:30〜元日0:30に飫肥城の鐘つき堂で除夜の鐘つき。当日13時から先着108名に番号札、獅子舞も。",
-      "source": "飫肥城 公式サイト",
-      "url": "https://obijyo.com/2026/12/25/%e9%a3%ab%e8%82%a5%e5%9f%8e%e3%81%ae%e9%99%a4%e5%a4%9c%e3%81%ae%e9%90%98%e3%82%92%e3%81%a4%e3%81%8f%e4%bc%9a%e3%81%ae%e9%96%8b%e5%82%ac-2/"
     },
     {
       "name": "第28回会津絵ろうそくまつり～ゆきほたる～",
@@ -2940,6 +2786,20 @@
       "desc": "3月の毎週日曜13時30分、津山観光センター発。地元ガイドと津山城か町並みを約2時間歩く。無料・予約不要。",
       "source": "岡山観光WEB（津山市観光協会）",
       "url": "https://www.okayama-kanko.jp/event/detail_1002251.html"
+    },
+    {
+      "name": "展示解説会",
+      "castle": "高知城",
+      "pref": "高知県",
+      "region": "chugoku-shikoku",
+      "type": "展示",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "free": true,
+      "resv": false,
+      "desc": "1月9日11時から約30分、高知城歴史博物館3階の特別展示室で学芸員が展示の見どころを解説。予約不要、観覧券が必要。",
+      "source": "高知県立高知城歴史博物館",
+      "url": "https://www.kochi-johaku.jp/program/9270/"
     }
   ]
 }
