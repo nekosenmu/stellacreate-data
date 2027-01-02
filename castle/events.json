@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02",
+  "updated": "2027-01-03",
   "events": [
     {
       "name": "広島城周遊謎解きゲーム「鯉城に眠る古文書の謎」",
@@ -1276,20 +1276,6 @@
       "url": "https://wakayamajo.jp/official-event/2067/"
     },
     {
-      "name": "書き初め",
-      "castle": "松江城",
-      "pref": "島根県",
-      "region": "chugoku-shikoku",
-      "type": "体験",
-      "start": "2027-01-02",
-      "end": "2027-01-02",
-      "free": true,
-      "resv": true,
-      "desc": "松江歴史館で書道の先生に習いながら書き初めをする。1回30分・5名、道具は館が用意。予約は定員に達した。",
-      "source": "松江歴史館",
-      "url": "https://matsu-reki.jp/event/20230102/"
-    },
-    {
       "name": "企画展「首里城－琉球の御城－」",
       "castle": "首里城",
       "pref": "沖縄県",
@@ -1766,20 +1752,6 @@
       "url": "https://wakayamajo.jp/official-event/2060/"
     },
     {
-      "name": "火縄銃の演武と居合切り",
-      "castle": "松江城",
-      "pref": "島根県",
-      "region": "chugoku-shikoku",
-      "type": "体験",
-      "start": "2027-01-02",
-      "end": "2027-01-02",
-      "free": true,
-      "resv": false,
-      "desc": "松江歴史館で松江城鉄炮隊が新年の初撃ちを披露し、居合切りも実演。11時・14時から各30分ほど、観覧無料。",
-      "source": "松江歴史館",
-      "url": "https://matsu-reki.jp/event/hinawa/"
-    },
-    {
       "name": "特別茶席「きはる庵」（初釜）",
       "castle": "松江城",
       "pref": "島根県",
@@ -1960,20 +1932,6 @@
       "desc": "佐賀にゆかりのある近現代の絵画を学芸員が紹介。博物館1階ホールで13時30分〜15時、無料・予約不要。",
       "source": "佐賀県立名護屋城博物館",
       "url": "https://saga-museum.jp/nagoya/event/004676.html"
-    },
-    {
-      "name": "令和9年 新年一般参賀",
-      "castle": "江戸城",
-      "pref": "東京都",
-      "region": "kanto",
-      "type": "祭り・パレード",
-      "start": "2027-01-02",
-      "end": "2027-01-02",
-      "free": true,
-      "resv": false,
-      "desc": "皇居の正門から入り、長和殿ベランダでの両陛下のお出ましを祝う。入門は9時30分〜14時10分、手荷物検査あり。",
-      "source": "宮内庁",
-      "url": "https://www.kunaicho.go.jp/visit/sanga/sanga01.html"
     },
     {
       "name": "令和9年小田原市消防出初式",
@@ -2382,20 +2340,6 @@
       "url": "https://kochipark.jp/kochijyo/event/%e3%82%88%e3%81%95%e3%81%93%e3%81%84%e9%ab%98%e7%9f%a5-%e5%ae%b5%e3%81%ae%e8%88%9e%ef%bd%9e%e5%86%ac%e3%81%ae%e9%99%a3%ef%bd%9e/"
     },
     {
-      "name": "お正月イベント",
-      "castle": "吉野ケ里",
-      "pref": "佐賀県",
-      "region": "kyushu",
-      "type": "祭り・パレード",
-      "start": "2027-01-01",
-      "end": "2027-01-02",
-      "free": true,
-      "resv": false,
-      "desc": "元日は東口で和太鼓演奏と甘酒の振る舞い、2日は西口で赤米入りおかず味噌を先着で配布。",
-      "source": "吉野ヶ里歴史公園",
-      "url": "https://www.yoshinogari.jp/event/oshogatsu-event-3.html"
-    },
-    {
       "name": "【事前先着申込制】アンギン編みで布づくり",
       "castle": "吉野ケ里",
       "pref": "佐賀県",
@@ -2676,20 +2620,6 @@
       "url": "https://www.okayama-kanko.jp/event/detail_100626.html"
     },
     {
-      "name": "金沢城公園 年末年始の夜間開園・ライトアップ",
-      "castle": "金沢城",
-      "pref": "石川県",
-      "region": "chubu",
-      "type": "ライトアップ",
-      "start": "2026-12-29",
-      "end": "2027-01-02",
-      "free": true,
-      "resv": false,
-      "desc": "菱櫓や河北門、玉泉院丸庭園を日没〜21時に照らす。大晦日から元日にかけては夜通し開園。",
-      "source": "石川県金沢城・兼六園管理事務所",
-      "url": "https://shiro-niwa.pref.ishikawa.lg.jp/kanazawa-castle/_wp/wp-content/uploads/2026/12/61d9901d1a568cd83e68c15229500a75.pdf"
-    },
-    {
       "name": "博物館歴史講座「川越の近代」",
       "castle": "川越城",
       "pref": "埼玉県",
@@ -2800,6 +2730,20 @@
       "desc": "1月9日11時から約30分、高知城歴史博物館3階の特別展示室で学芸員が展示の見どころを解説。予約不要、観覧券が必要。",
       "source": "高知県立高知城歴史博物館",
       "url": "https://www.kochi-johaku.jp/program/9270/"
+    },
+    {
+      "name": "令和9年 重要文化財 大阪城の櫓YAGURA特別公開（春）",
+      "castle": "大阪城",
+      "pref": "大阪府",
+      "region": "kinki",
+      "type": "展示",
+      "start": "2027-03-13",
+      "end": "2027-05-23",
+      "free": false,
+      "resv": false,
+      "desc": "多聞櫓と千貫櫓の内部を公開。土日祝中心で春休み・GWは毎日、10時〜16時半。大人900円。",
+      "source": "大阪市 報道発表資料",
+      "url": "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000693228.html"
     }
   ]
 }
